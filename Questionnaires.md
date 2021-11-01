@@ -10,6 +10,11 @@ INSERT SUMMARY. The baseline questionnaire consists of four modules.
 
 
 [Module 3](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Module3%20Qx_%20Smoking%2C%20Alcohol%2C%20Sun%20Exposure.pdf): Smoking, Alcohol, and Sun Exposure
+* Tobacco & Nicotine (type, mode, frequency, duration)
+* Marijuana (type, mode, frequency, duration) 
+* Alcohol (type, frequency, duration)
+* Sun Exposure (burn history, sunscreen and tanning bed use) 
+* Freckling and Natural eye, hair, and skin color 
 
 [Module 4](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Module4%20Qx_%20Where%20You%20Live%20and%20Work.pdf): Where you Live and Work. 
 
