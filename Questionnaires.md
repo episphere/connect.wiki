@@ -1,5 +1,5 @@
 ### Questionnaire Administration
-INSERT SUMMARY. Questionnaires are administered electronically through the MyConnect participant application (“app”). 
+Questionnaires are administered electronically through the [MyConnect app](https://myconnect-stage.cancer.gov/#). 
 
 ***
 
