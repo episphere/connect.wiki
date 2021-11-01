@@ -1,5 +1,5 @@
 ### Questionnaire Administration
-Questionnaires are administered electronically through the [MyConnect app](https://myconnect-stage.cancer.gov/#). 
+Questionnaires are administered electronically through the [MyConnect app](https://myconnect-stage.cancer.gov/#), which is accessible on any computer, tablet, or smartphone. Participants receive email notifications to complete the baseline modules when they join Connect and periodically for follow-up questionnaires in the subsequent years. 
 
 ***
 
