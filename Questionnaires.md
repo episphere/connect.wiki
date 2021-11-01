@@ -1,10 +1,12 @@
 ### Questionnaire Administration
 INSERT SUMMARY. Questionnaires are administered electronically through the MyConnect participant application (“app”). 
 
+***
+
 ### Baseline Questionnaire
 The baseline questionnaire consists of four modules. 
 
-[Module 1](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Module1%20Qx_%20Background%2C%20Overall%20Health.pdf): Background and Overall Health
+[Module 1](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Module1%20Qx_%20Background%2C%20Overall%20Health.pdf): Background and Overall Health:
 * Background Information (Age, Marital Status, Race/Ethnicity, 1st Language Spoken, Height/Weight)
 * Sex & Gender (Sex Assigned at Birth, Organ Inventory, Gender Identity and Expression, Sexual Orientation)
 * Medical History (Surgeries, Blood Transfusions, Cardiovascular and Kidney Diseases, Digestive System and Systemic Problems, Thyroid Disorder, Diabetes, Graves’, STDs/STIs, and Respiratory, Urinary, Reproductive & Systemic Problems)
@@ -13,7 +15,7 @@ The baseline questionnaire consists of four modules.
 * Education (Level and Status)
 * Occupation (SOCcer, Household Income & Inhabitants)
 
-[Module 2](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Module2%20Qx_%20Medications%2C%20Reproductive%20Health%2C%20Exercise%2C%20Sleep.pdf): Medications, Reproductive Health, Exercise, and Sleep
+[Module 2](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Module2%20Qx_%20Medications%2C%20Reproductive%20Health%2C%20Exercise%2C%20Sleep.pdf): Medications, Reproductive Health, Exercise, and Sleep:
 * Medications (Pain Relivers, Cholesterol and Blood Pressure Medications, Metformin, Insulin, Acid Suppressive Drugs)
 * Menstrual Periods
 * Pregnancy & Fertility
@@ -22,25 +24,26 @@ The baseline questionnaire consists of four modules.
 * Sleep
 * Shift work
 
-[Module 3](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Module3%20Qx_%20Smoking%2C%20Alcohol%2C%20Sun%20Exposure.pdf): Smoking, Alcohol, and Sun Exposure
+[Module 3](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Module3%20Qx_%20Smoking%2C%20Alcohol%2C%20Sun%20Exposure.pdf): Smoking, Alcohol, and Sun Exposure:
 * Tobacco & Nicotine (type, mode, frequency, duration)
 * Marijuana (type, mode, frequency, duration) 
 * Alcohol (type, frequency, duration)
 * Sun Exposure (burn history, sunscreen and tanning bed use) 
 * Freckling and Natural eye, hair, and skin color 
 
-[Module 4](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Module4%20Qx_%20Where%20You%20Live%20and%20Work.pdf): Where you Live and Work. 
-
+[Module 4](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Module4%20Qx_%20Where%20You%20Live%20and%20Work.pdf): Where you Live and Work: 
 * Residential, childhood, and seasonal/vacation home history
 * Home water source and use
 * Adult tap water intake and use
 * Work commute (current and historical)
 * Student commute (current and historical)
 
+***
+
 ### Biospecimen Questionnaires 
 The Biospecimen questionnaires are unique to the specimen donation setting. The [Research Appointment Questionnaire](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimen%20Qx_%20Research%20Appointment.pdf) is administered when blood, urine, and mouthwash samples are collected at a research appointment. The [Clinical Collection Questionnaire](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimen%20Qx_%20Clinical%20Collection.pdf) is administered when the participant provides only blood and urine samples in a clinical collection setting. The [At-Home Mouthwash Questionnaire](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimen%20Qx_%20At-Home%20Mouthwash.pdf) is administered when the participant completes the mouthwash saliva sample at home. The following summarizes data collected by sample donation.
 
-Blood and Urine Data Collection
+Blood and Urine Data Collection:
 * Behavior Before Sample Donation
 * OTC Medication Use (Pain Relievers & Stomach Acid Suppressors)
 * Menstrual Period
@@ -48,7 +51,7 @@ Blood and Urine Data Collection
 * Contraceptive Use & Hormone Therapy 
 * COVID-19 (Testing, Symptoms, Hospitalization, Long-term Effects, Vaccination)
 
-Mouthwash Data Collection
+Mouthwash Data Collection:
 * Behavior Before Sample Donation 
 * Oral Hygiene Practices & Product Use
 * Tooth Loss
@@ -57,6 +60,10 @@ Mouthwash Data Collection
 * Cavities 
 * Periodontal Disease
 * Antibiotics Use 
+
+
+***
+
 
 ### Call for New Concepts
 The Connect Team is soliciting concepts for new questionnaire topics and enhancements to existing questionnaire modules. Submissions can range from a single question to several questions in a stand-alone module. For more information on this open call please visit the [Call for New Concepts](https://github.com/episphere/connect/wiki/Call-for-New-Concepts) page. 
