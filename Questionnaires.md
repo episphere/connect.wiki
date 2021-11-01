@@ -38,7 +38,15 @@ The baseline questionnaire consists of four modules.
 * Student commute (current and historical)
 
 ### Biospecimen Questionnaires 
-The Biospecimen questionnaires are unique to the specimen donation setting. The [Research Appointment Questionnaire](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimen%20Qx_%20Research%20Appointment.pdf) is administered when blood, urine, and mouthwash samples are collected at a research appointment. The [Clinical Collection Questionnaire](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimen%20Qx_%20Clinical%20Collection.pdf) is administered when the participant provides only blood and urine samples in a clinical collection setting. The [At-Home Mouthwash Questionnaire](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimen%20Qx_%20At-Home%20Mouthwash.pdf) is administered when the participant completes the mouthwash saliva sample at home. The following summarizes data collected for each type of sample donation.
+The Biospecimen questionnaires are unique to the specimen donation setting. The [Research Appointment Questionnaire](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimen%20Qx_%20Research%20Appointment.pdf) is administered when blood, urine, and mouthwash samples are collected at a research appointment. The [Clinical Collection Questionnaire](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimen%20Qx_%20Clinical%20Collection.pdf) is administered when the participant provides only blood and urine samples in a clinical collection setting. The [At-Home Mouthwash Questionnaire](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimen%20Qx_%20At-Home%20Mouthwash.pdf) is administered when the participant completes the mouthwash saliva sample at home. The following summarizes data collected by sample donation.
+
+Blood and Urine Data Collection
+* Behavior Before Sample Donation
+* OTC Medication Use (Pain Relievers & Stomach Acid Suppressors)
+* Menstrual Period
+* Pregnant & Breastfeeding Status
+* Contraceptive Use & Hormone Therapy 
+* COVID-19 (Testing, Symptoms, Hospitalization, Long-term Effects, Vaccination)
 
 Mouthwash Data Collection
 * Behavior Before Sample Donation 
@@ -48,8 +56,7 @@ Mouthwash Data Collection
 * Professional Dental Cleaning History
 * Cavities 
 * Periodontal Disease
-* Antibiotics Use
-
+* Antibiotics Use 
 
 ### Call for New Concepts
 The Connect Team is soliciting concepts for new questionnaire topics and enhancements to existing questionnaire modules. Submissions can range from a single question to several questions in a stand-alone module. For more information on this open call please visit the [Call for New Concepts](https://github.com/episphere/connect/wiki/Call-for-New-Concepts) page. 
