@@ -5,6 +5,13 @@ INSERT SUMMARY. Questionnaires are administered electronically through the MyCon
 The baseline questionnaire consists of four modules. 
 
 [Module 1](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Module1%20Qx_%20Background%2C%20Overall%20Health.pdf): Background and Overall Health
+* Background Information (Age, Marital Status, Race/Ethnicity, 1st Language Spoken, Height, Weight, Born a Twin/Multiple)
+* Sex & Gender (Sex Assigned at Birth, Organ Inventory (if Intersex), Gender Identity and Expression, Sexual Orientation)
+* Medical History (Surgeries, Blood Transfusions, Cardiovascular and Kidney Diseases, Digestive System and Systemic Problems, Thyroid Disorder, Diabetes, Graves’, STDs/STIs, and Respiratory, Urinary, Reproductive & Systemic Problems)
+* Family History of Cancer (Parents, Siblings, & Children)
+* General Health (Pain, Hair Pattern & Loss, Acne)
+* Education (Level and Status)
+* Occupation (SOCcer, Household Income & Inhabitants)
 
 [Module 2](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Module2%20Qx_%20Medications%2C%20Reproductive%20Health%2C%20Exercise%2C%20Sleep.pdf): Medications, Reproductive Health, Exercise, and Sleep
 * Medications (Pain Relivers, Cholesterol and Blood Pressure Medications, Metformin, Insulin, Acid Suppressive Drugs)
