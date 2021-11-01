@@ -23,4 +23,4 @@ INSERT SUMMARY. The baseline questionnaire consists of four modules.
 INSERT SUMMARY.
 
 ### Call for New Concepts
-The Connect Team is soliciting concepts for new questionnaire topics and enhancements to existing questionnaire modules. Submissions can range from a single question to several questions in a stand-alone module. For more information on this open call please visit the Call for New Concepts page [INSERT LINK]. 
+The Connect Team is soliciting concepts for new questionnaire topics and enhancements to existing questionnaire modules. Submissions can range from a single question to several questions in a stand-alone module. For more information on this open call please visit the [Call for New Concepts](https://github.com/episphere/connect/wiki/Call-for-New-Concepts) page. 
