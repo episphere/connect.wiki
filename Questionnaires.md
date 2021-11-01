@@ -6,7 +6,7 @@ The baseline questionnaire consists of four modules.
 
 [Module 1](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Module1%20Qx_%20Background%2C%20Overall%20Health.pdf): Background and Overall Health
 * Background Information (Age, Marital Status, Race/Ethnicity, 1st Language Spoken, Height/Weight)
-* Sex & Gender (Sex Assigned at Birth, Organ Inventory (if Intersex), Gender Identity and Expression, Sexual Orientation)
+* Sex & Gender (Sex Assigned at Birth, Organ Inventory, Gender Identity and Expression, Sexual Orientation)
 * Medical History (Surgeries, Blood Transfusions, Cardiovascular and Kidney Diseases, Digestive System and Systemic Problems, Thyroid Disorder, Diabetes, Graves’, STDs/STIs, and Respiratory, Urinary, Reproductive & Systemic Problems)
 * Family History of Cancer (Parents, Siblings, & Children)
 * General Health (Pain, Hair Pattern & Loss, Acne)
@@ -38,12 +38,17 @@ The baseline questionnaire consists of four modules.
 * Student commute (current and historical)
 
 ### Biospecimen Questionnaires 
-The biospecimen questionnaires are unique to the specimen donation setting. The [Research Appointment Questionnaire](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimen%20Qx_%20Research%20Appointment.pdf) is administered when blood, urine, and mouthwash samples are collected at a research appointment. The[Clinical Collection Questionnaire](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimen%20Qx_%20Clinical%20Collection.pdf) is administered when the participant provides only blood and urine samples in a clinical collection setting. The [At-Home Mouthwash Questionnaire](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimen%20Qx_%20At-Home%20Mouthwash.pdf) is administered when the participant completes the mouthwash saliva sample at home. The following summarizes data collected for each type of sample donation.
+The Biospecimen questionnaires are unique to the specimen donation setting. The [Research Appointment Questionnaire](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimen%20Qx_%20Research%20Appointment.pdf) is administered when blood, urine, and mouthwash samples are collected at a research appointment. The [Clinical Collection Questionnaire](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimen%20Qx_%20Clinical%20Collection.pdf) is administered when the participant provides only blood and urine samples in a clinical collection setting. The [At-Home Mouthwash Questionnaire](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimen%20Qx_%20At-Home%20Mouthwash.pdf) is administered when the participant completes the mouthwash saliva sample at home. The following summarizes data collected for each type of sample donation.
 
 Mouthwash Data Collection
-* Time of last food/drink consumption
-* Behavior 1 hour before sample donation (teeth brushing, mouth rinse use, chewing gum use, tobacco/nicotine product use)
-* Oral hygiene practices and product use in past month
+* Behavior Before Sample Donation 
+* Oral Hygiene Practices & Product Use
+* Tooth Loss
+* Denture/Dental Appliance Use
+* Professional Dental Cleaning History
+* Cavities 
+* Periodontal Disease
+* Antibiotics Use
 
 
 ### Call for New Concepts
