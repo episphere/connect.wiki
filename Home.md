@@ -1,1 +1,7 @@
-Welcome to the Connect wiki!
+## Welcome to the Connect wiki!
+
+### Purpose
+
+### Accessibility
+
+### Privacy
