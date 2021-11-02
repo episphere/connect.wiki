@@ -1,4 +1,4 @@
-## Welcome to the Connect wiki!
+## Welcome to the Connect for Cancer Prevention Study Wiki!
 
 ### Purpose
 
