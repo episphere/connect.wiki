@@ -66,4 +66,4 @@ Mouthwash Data Collection
 
 
 ### Call for New Concepts
-The Connect Team is soliciting concepts for new questionnaire topics and enhancements to existing questionnaire modules. Submissions can range from a single question to several questions in a stand-alone module. For more information visit the [Call for New Concepts](https://github.com/episphere/connect/wiki/Call-for-New-Concepts) page. 
+The Connect Team is not currently soliciting concepts for new questionnaire topics and enhancements to existing questionnaire modules. For more information on submission requirements and future calls please visit the [Call for New Concepts](https://github.com/episphere/connect/wiki/Call-for-New-Concepts) page. 
