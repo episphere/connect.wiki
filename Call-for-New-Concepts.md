@@ -1,5 +1,5 @@
 ### Concept Process 
-The Connect Team is not currently soliciting concepts for new questionnaire topics and enhancements to existing modules. The last call was open to members of DCEG and participating recruitment sites, and closed on 12/3/2021. There will be future calls for new concepts, submission period TBD.   
+The Connect Team is not currently soliciting concepts for new questionnaire topics and enhancements to existing modules. There will be future calls for new concepts, submission period TBD.   
 
 ***
 
