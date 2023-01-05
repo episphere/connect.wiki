@@ -21,4 +21,4 @@ Proposals will be evaluated within 6 weeks by the Connect Questionnaire Subcommi
 
 A protocol for accessing data will be developed by 2023, which is when data will become available. There will be additional calls for proposals in the future.  
 
-Questions? Contact [Julie Cusack](julie.cusack@nih.gov)
+Questions? Contact [Julie Cusack](mailto:julie.cusack@nih.gov)
