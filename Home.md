@@ -11,4 +11,4 @@ This state-of-the-art cohort is built with an efficient, flexible, and integrate
 ***
 
 ### Contact
-Further questions about the Connect for Cancer Prevention Study can be directed to [Mia M. Gaudet](mailto:mia.gaudet@nih.gov), Ph.D., Chief Scientist, Division of Cancer Epidemiology and Genetics, National Cancer Institute. 
+Further questions about the Connect for Cancer Prevention Study can be directed to [Mia M. Gaudet](mailto:mia.gaudet@nih.gov), Ph.D., Senior Scientist, Division of Cancer Epidemiology and Genetics, National Cancer Institute. 
