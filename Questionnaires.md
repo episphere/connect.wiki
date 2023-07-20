@@ -41,7 +41,8 @@ The baseline questionnaire consists of four modules.
 ***
 
 ### Biospecimen Questionnaires 
-The biospecimen questionnaires are triggered following sample donation. The Research Appointment Questionnaire is administered when blood, urine, and mouthwash samples are collected at a research appointment. The Clinical Collection Questionnaire is administered when the participant provides only blood and urine samples in a clinical collection setting. The At-Home Mouthwash Questionnaire is administered when the participant completes the mouthwash saliva sample at home. The following summarizes data collected by sample donation. 
+The biospecimen questionnaires are triggered following sample donation. The **Blood, Urine, and Mouthwash Sample Survey** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimens%20Survey%20-%20Research%20Appointment%20(Blood%2C%20Urine%2C%20Mouthwash).docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimens%20Survey%20-%20Research%20Appointment%20(Blood%2C%20Urine%2C%20Mouthwash).pdf) is administered when blood, urine, and mouthwash samples are collected at a research appointment. The **Blood and Urine Sample Survey** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimens%20Survey%20-%20Clinical%20Collection%20(Blood%20%26%20Urine).docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimens%20Survey%20-%20Clinical%20Collection%20(Blood%20%26%20Urine).pdf) is administered when blood and urine samples are collected in a clinical collection setting. The **At-Home Mouthwash Sample Survey** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimen%20Survey_At%20Home%20Mouthwash.docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimen%20Survey_At%20Home%20Mouthwash.pdf) is administered when the participant completes the mouthwash saliva sample at home. 
+The COVID-19 Survey is triggered along with blood and urine sample donation, regardless of the donation setting. Prior to 7/5/2023, the COVID-19 questions were part of the Blood, Urine, and Mouthwash Sample Survey and Blood and Urine Sample Survey. The Menstrual Cycle Survey is an additional short survey that is administered if participants report in Blood, Urine, and Mouthwash Sample Survey or Blood and Urine Sample Survey that they menstruated in the past 60 days. The following summarizes data collected by sample donation. 
 
 Blood and Urine Data Collection
 * Behavior Before Sample Donation
@@ -49,7 +50,7 @@ Blood and Urine Data Collection
 * Menstrual Period
 * Pregnant & Breastfeeding Status
 * Contraceptive Use & Hormone Therapy 
-* COVID-19 (Testing, Symptoms, Hospitalization, Long-term Effects, Vaccination)
+* COVID-19 (Infections, Symptoms, Hospitalization, Long-term Effects, Vaccination)_
 
 Mouthwash Data Collection
 * Behavior Before Sample Donation 
