@@ -6,7 +6,7 @@ Questionnaires are administered electronically through the [MyConnect app](https
 ### Baseline Questionnaire
 The baseline questionnaire consists of four modules. 
 
-[Module 1](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Module%201.pdf): Background and Overall Health
+**Module 1: Background and Overall Health** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%201.docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%201.pdf)
 * Background Information (Age, Marital Status, Race/Ethnicity, 1st Language Spoken, Height/Weight)
 * Sex & Gender (Sex Assigned at Birth, Organ Inventory, Gender Identity and Expression, Sexual Orientation)
 * Medical History (Surgeries, Blood Transfusions, Cardiovascular and Kidney Diseases, Digestive System and Systemic Problems, Thyroid Disorder, Diabetes, Graves’, STDs/STIs, and Respiratory, Urinary, Reproductive & Systemic Problems)
@@ -15,7 +15,7 @@ The baseline questionnaire consists of four modules.
 * Education (Level and Status)
 * Occupation (SOCcer, Household Income & Inhabitants)
 
-[Module 2](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Module%202.pdf): Medications, Reproductive Health, Exercise, and Sleep
+**Module 2: Medications, Reproductive Health, Exercise, and Sleep** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%202.docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%202.pdf)
 * Medications (Pain Relivers, Cholesterol and Blood Pressure Medications, Metformin, Insulin, Acid Suppressive Drugs)
 * Menstrual Periods
 * Pregnancy & Fertility
@@ -24,14 +24,14 @@ The baseline questionnaire consists of four modules.
 * Sleep
 * Shift work
 
-[Module 3](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Module%203.pdf): Smoking, Alcohol, and Sun Exposure
+**Module 3: Smoking, Alcohol, and Sun Exposure** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%203.docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%203.pdf)
 * Tobacco & Nicotine (type, mode, frequency, duration)
 * Marijuana (type, mode, frequency, duration) 
 * Alcohol (type, frequency, duration)
 * Sun Exposure (burn history, sunscreen and tanning bed use) 
 * Freckling and Natural eye, hair, and skin color 
 
-[Module 4](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Module%204.pdf): Where you Live and Work
+**Module 4: Where you Live and Work** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%204.docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%204.pdf)
 * Residential, childhood, and seasonal/vacation home history
 * Home water source and use
 * Adult tap water intake and use
@@ -41,7 +41,7 @@ The baseline questionnaire consists of four modules.
 ***
 
 ### Biospecimen Questionnaires 
-The biospecimen questionnaires are triggered following sample donation. The [Research Appointment Questionnaire](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimen%20Survey_Research%20Appointment.pdf) is administered when blood, urine, and mouthwash samples are collected at a research appointment. The [Clinical Collection Questionnaire](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimen%20Survey_Clinical%20Collection.pdf) is administered when the participant provides only blood and urine samples in a clinical collection setting. The [At-Home Mouthwash Questionnaire](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimen%20Survey_At%20Home%20Mouthwash.pdf) is administered when the participant completes the mouthwash saliva sample at home. The following summarizes data collected by sample donation.
+The biospecimen questionnaires are triggered following sample donation. The Research Appointment Questionnaire is administered when blood, urine, and mouthwash samples are collected at a research appointment. The Clinical Collection Questionnaire is administered when the participant provides only blood and urine samples in a clinical collection setting. The At-Home Mouthwash Questionnaire is administered when the participant completes the mouthwash saliva sample at home. The following summarizes data collected by sample donation. 
 
 Blood and Urine Data Collection
 * Behavior Before Sample Donation
