@@ -1,5 +1,5 @@
 ### Questionnaire Administration
-Questionnaires are administered electronically through the [MyConnect app](https://myconnect-stage.cancer.gov/#), which is accessible on any computer, tablet, or smartphone. Participants receive email notifications to complete the baseline modules when they join Connect and periodically for follow-up questionnaires in the subsequent years. 
+Questionnaires are administered electronically through the [MyConnect PWA](https://myconnect-stage.cancer.gov/#), which is accessible on any computer, tablet, or smartphone. Participants receive email notifications to complete the baseline modules when they join Connect and periodically for follow-up questionnaires in the subsequent years. 
 
 ***
 
@@ -52,7 +52,7 @@ Blood and Urine Data Collection
 * Menstrual Period
 * Pregnant & Breastfeeding Status
 * Contraceptive Use & Hormone Therapy 
-* COVID-19 (Infections, Symptoms, Hospitalization, Long-term Effects, Vaccination)_
+* COVID-19 (Infections, Symptoms, Hospitalization, Long-term Effects, Vaccination)
 
 Mouthwash Data Collection
 * Behavior Before Sample Donation 
