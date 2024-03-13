@@ -7,13 +7,12 @@ Questionnaires are administered electronically through the [MyConnect PWA](https
 The baseline questionnaire consists of four modules. 
 
 **Module 1: Background and Overall Health** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%201.docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%201.pdf)
-* Background Information (Age, Marital Status, Race/Ethnicity, 1st Language Spoken, Height/Weight)
+* Background Information (Age, Marital Status, Race/Ethnicity, 1st Language Spoken)
 * Sex & Gender (Sex Assigned at Birth, Organ Inventory, Gender Identity and Expression, Sexual Orientation)
-* Medical History (Surgeries, Blood Transfusions, Cardiovascular and Kidney Diseases, Digestive System and Systemic Problems, Thyroid Disorder, Diabetes, Graves’, STDs/STIs, and Respiratory, Urinary, Reproductive & Systemic Problems)
+* Medical History (Surgeries, Non-Melanoma Skin Cancer, Diseases & Conditions)
 * Family History of Cancer (Parents, Siblings, & Children)
-* General Health (Pain, Hair Pattern & Loss, Acne)
-* Education (Level and Status)
-* Occupation (SOCcer, Household Income & Inhabitants)
+* Anthropometry 
+* Education & Occupation 
 
 **Module 2: Medications, Reproductive Health, Exercise, and Sleep** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%202.docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%202.pdf)
 * Medications (Pain Relivers, Cholesterol and Blood Pressure Medications, Metformin, Insulin, Acid Suppressive Drugs)
@@ -25,11 +24,12 @@ The baseline questionnaire consists of four modules.
 * Shift work
 
 **Module 3: Smoking, Alcohol, and Sun Exposure** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%203.docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%203.pdf)
-* Tobacco & Nicotine (type, mode, frequency, duration)
-* Marijuana (type, mode, frequency, duration) 
-* Alcohol (type, frequency, duration)
-* Sun Exposure (burn history, sunscreen and tanning bed use) 
-* Freckling and Natural eye, hair, and skin color 
+* Tobacco & Nicotine (assess frequency, duration, and history by product type)
+* Marijuana (assess frequency, duration, and history by product type)
+* Alcohol (assess frequency, duration, and history by product type)
+* Sun Exposure (burn history, sunscreen, and tanning bed use) 
+* Freckling
+* Natural eye, hair, and skin color 
 
 **Module 4: Where you Live and Work** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%204.docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%204.pdf)
 * Residential, childhood, and seasonal/vacation home history
@@ -49,7 +49,7 @@ The **Menstrual Cycle Survey** [(Word Doc.)](https://github.com/episphere/connec
 **Blood and Urine Data Collection**
 * Behavior Before Sample Donation
 * OTC Medication Use (Pain Relievers & Stomach Acid Suppressors)
-* Menstrual Period
+* Recent Menstrual Period History
 * Pregnant & Breastfeeding Status
 * Contraceptive Use & Hormone Therapy 
 * COVID-19 (Infections, Symptoms, Hospitalization, Long-term Effects, Vaccination)
@@ -67,19 +67,19 @@ The **Menstrual Cycle Survey** [(Word Doc.)](https://github.com/episphere/connec
 
 ***
 ### Quality of Life Survey
-The Quality of Life Survey is triggered 3 months post-verification. The survey consists of the PROMIS-29 Profile (v2.0), and measures from the following additional PROMIS domains: Satisfaction with Social Roles and Activities, Social Isolation, and Cognitive Function. The measures are in the _fixed, 4-item, short-form_ measurement type and are programmed and rendered in Quest. Response values are sent through the NCI license for the PROMIS API to calculate the participant t-score. Future repeat assessments will utilize the _Computer Adaptive Tests_ measurement type. PDFs of PROMIS measures are available on [HealthMeasures](https://www.healthmeasures.net/explore-measurement-systems/promis/obtain-administer-measures).  
+The Quality of Life Survey is triggered 3 months post-verification. The survey consists of the PROMIS-29 Profile (v2.0), and measures from the following additional domains: Satisfaction with Social Roles and Activities, Social Isolation, and Cognitive Function. The measures are in the _fixed, 4-item, short-form_ measurement type (v2.0) and are programmed and rendered in Quest. Response values are sent through the NCI license for the PROMIS API to calculate the participant t-score. Future repeat assessments will utilize the _Computer Adaptive Tests_ measurement type. PDFs of PROMIS measures are available on [HealthMeasures](https://www.healthmeasures.net/explore-measurement-systems/promis/obtain-administer-measures).  
 
-**PROMIS-29**
-A collection of 4-item short forms assessing anxiety, depression, fatigue, pain interference, physical function, sleep disturbance, and ability to participate in social roles and activities. The 1-item Pain Intensity question was omitted as Pain Intensity is assessed Module 1.
+**PROMIS-29**:
+A collection of domains assessing anxiety, depression, fatigue, pain interference, physical function, sleep disturbance, and ability to participate in social roles and activities. The 1-item Pain Intensity question is omitted from the Quality of Life Survey. 
 
-**Satisfaction with Social Roles and Activities**
-4-item short form on satisfaction with performing one’s usual social roles and activities (e.g., “I am satisfied with my ability to participate in family activities”).
+**Satisfaction with Social Roles and Activities**:
+domain assesses satisfaction with performing one’s usual social roles and activities
 
-**Social Isolation**
-4-item short form on perceptions of being avoided, excluded, detached, disconnected from, or unknown by, others.
+**Social Isolation**:
+domain assesses perceptions of being avoided, excluded, detached, disconnected from, or unknown by, others
 
-**Cognitive Function**
-4-item short form on mental acuity, concentration, verbal and nonverbal memory, verbal fluency, and perceived changes in these cognitive functions.
+**Cognitive Function**:
+domain assesses mental acuity, concentration, verbal and nonverbal memory, verbal fluency, and perceived changes in these cognitive functions
 
     
 ***
