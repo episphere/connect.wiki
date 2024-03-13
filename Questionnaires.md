@@ -66,6 +66,9 @@ Mouthwash Data Collection
 
 
 ***
+### Quality of Life Survey
+The Quality of Life Survey is triggered 3 months post-verification. The survey consists of the PROMIS-29 Profile (v2.0) questions, and questions from the following additional PROMIS domains: Satisfaction with Social Roles and Activities, Social Isolation, and Cognitive Function.    
+***
 
 
 ### Call for New Concepts
