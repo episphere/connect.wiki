@@ -9,34 +9,33 @@ The baseline questionnaire consists of four modules.
 **Module 1: Background and Overall Health** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%201.docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%201.pdf)
 * Background Information (Age, Marital Status, Race/Ethnicity, 1st Language Spoken)
 * Sex & Gender (Sex Assigned at Birth, Organ Inventory, Gender Identity and Expression, Sexual Orientation)
-* Medical History (Surgeries, Non-Melanoma Skin Cancer, Diseases & Conditions)
+* Medical History (Surgeries, Non-Melanoma Skin Cancer, Diseases/Conditions)
 * Family History of Cancer (Parents, Siblings, & Children)
 * Anthropometry 
 * Education & Occupation 
 
 **Module 2: Medications, Reproductive Health, Exercise, and Sleep** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%202.docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%202.pdf)
-* Medications (Pain Relivers, Cholesterol and Blood Pressure Medications, Metformin, Insulin, Acid Suppressive Drugs)
-* Menstrual Periods
-* Pregnancy & Fertility
-* Hormone Medications, Contraceptives, and Therapy
+* Medications (Rx & OTC)
+* Menstrual Health, Pregnancy, & Fertility History
+* Hormone Medications, Contraceptives, & Therapy
 * Physical Activity
 * Sleep
 * Shift work
 
 **Module 3: Smoking, Alcohol, and Sun Exposure** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%203.docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%203.pdf)
-* Tobacco & Nicotine (assess frequency, duration, and history by product type)
-* Marijuana (assess frequency, duration, and history by product type)
-* Alcohol (assess frequency, duration, and history by product type)
-* Sun Exposure (burn history, sunscreen, and tanning bed use) 
+* Tobacco & Nicotine (Frequency & duration assessed by product type)
+* Cannabis (Frequency & duration assessed by product type)
+* Alcohol (Frequency & duration assessed by product type)
+* Sun Exposure (sun burns, sunscreen, tanning bed use) 
 * Freckling
-* Natural eye, hair, and skin color 
+* Natural eye, hair, & skin color 
 
 **Module 4: Where you Live and Work** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%204.docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%204.pdf)
 * Residential, childhood, and seasonal/vacation home history
 * Home water source and use
 * Adult tap water intake and use
-* Work commute (Pre-Pandemic (current) and historical)
-* Student commute (current and historical)
+* Work commute (For job in 2019 (Pre-Pandemic) & longest-held job)
+* Student commute 
 
 ***
 
@@ -48,7 +47,7 @@ The **Menstrual Cycle Survey** [(Word Doc.)](https://github.com/episphere/connec
 
 **Blood and Urine Data Collection**
 * Behavior Before Sample Donation
-* OTC Medication Use (Pain Relievers & Stomach Acid Suppressors)
+* OTC Medication Use
 * Recent Menstrual Period History
 * Pregnant & Breastfeeding Status
 * Contraceptive Use & Hormone Therapy 
