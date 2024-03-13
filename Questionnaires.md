@@ -46,7 +46,7 @@ The biospecimen questionnaires are triggered following sample donation. The **Bl
 The **COVID-19 Survey** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimens%20Survey%20-%20COVID-19.docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimens%20Survey%20-%20COVID-19.pdf) is triggered along with blood and urine sample donation, regardless of the donation setting. Prior to 7/5/2023, the COVID-19 questions were part of the Blood, Urine, and Mouthwash Sample Survey and Blood and Urine Sample Survey. 
 The **Menstrual Cycle Survey** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Menstrual%20Cycle%20Survey.docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Menstrual%20Cycle%20Survey.pdf) is triggered if participants report in Blood, Urine, and Mouthwash Sample Survey or Blood and Urine Sample Survey that they menstruated in the past 60 days. The following summarizes data collected by sample donation. 
 
-Blood and Urine Data Collection
+**Blood and Urine Data Collection**
 * Behavior Before Sample Donation
 * OTC Medication Use (Pain Relievers & Stomach Acid Suppressors)
 * Menstrual Period
@@ -54,7 +54,7 @@ Blood and Urine Data Collection
 * Contraceptive Use & Hormone Therapy 
 * COVID-19 (Infections, Symptoms, Hospitalization, Long-term Effects, Vaccination)
 
-Mouthwash Data Collection
+**Mouthwash Data Collection**
 * Behavior Before Sample Donation 
 * Oral Hygiene Practices & Product Use
 * Tooth Loss
@@ -67,7 +67,21 @@ Mouthwash Data Collection
 
 ***
 ### Quality of Life Survey
-The Quality of Life Survey is triggered 3 months post-verification. The survey consists of the PROMIS-29 Profile (v2.0) questions, and questions from the following additional PROMIS domains: Satisfaction with Social Roles and Activities, Social Isolation, and Cognitive Function.    
+The Quality of Life Survey is triggered 3 months post-verification. The survey consists of the PROMIS-29 Profile (v2.0), and measures from the following additional PROMIS domains: Satisfaction with Social Roles and Activities, Social Isolation, and Cognitive Function. The measures are in the _fixed, 4-item, short-form_ measurement type and are programmed and rendered in Quest. Response values are sent through the NCI license for the PROMIS API to calculate the participant t-score. Future repeat assessments will utilize the _Computer Adaptive Tests_ measurement type. PDFs of PROMIS measures are available on [HealthMeasures](https://www.healthmeasures.net/explore-measurement-systems/promis/obtain-administer-measures).  
+
+**PROMIS-29**
+A collection of 4-item short forms assessing anxiety, depression, fatigue, pain interference, physical function, sleep disturbance, and ability to participate in social roles and activities. The 1-item Pain Intensity question was omitted as Pain Intensity is assessed Module 1.
+
+**Satisfaction with Social Roles and Activities**
+4-item short form on satisfaction with performing one’s usual social roles and activities (e.g., “I am satisfied with my ability to participate in family activities”).
+
+**Social Isolation**
+4-item short form on perceptions of being avoided, excluded, detached, disconnected from, or unknown by, others.
+
+**Cognitive Function**
+4-item short form on mental acuity, concentration, verbal and nonverbal memory, verbal fluency, and perceived changes in these cognitive functions.
+
+    
 ***
 
 
