@@ -1,0 +1,1 @@
+The most updated version of the Data Dictionary is located [here](https://github.com/Analyticsphere/ConnectMasterAndSurveyCombinedDataDictionary).
