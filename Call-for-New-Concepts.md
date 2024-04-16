@@ -17,8 +17,8 @@ To submit a questionnaire Concept, please submit the following information using
 ***
 
 ### Evaluation Process and Next Steps
-Proposals will be evaluated within 6 weeks by the Connect Questionnaire Subcommittee and the Steering Committee. Evaluation criteria include innovation and relevance to cancer, feasibility and validity, and participant burden. If your concept is selected, you will be invited to work closely with the Questionnaire Subcommittee to form a Working Group of 5-10 members and develop questions or the questionnaire module. 
+Proposals will be evaluated within 6 weeks by the Steering Committee. Evaluation criteria include innovation and relevance to cancer, feasibility and validity, and participant burden. If your concept is selected, you will be invited to form a Working Group of 5-10 members and develop questions or the questionnaire module. 
 
 There will be additional calls for proposals in the future.  
 
-Questions? Contact [Julie Cusack](mailto:julie.cusack@nih.gov)
+Questions? Contact Marie-Josephe Horner, Aileen Cunnane, or [Julie Cusack](mailto:julie.cusack@nih.gov)
