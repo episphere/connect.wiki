@@ -5,7 +5,7 @@ The Connect Team is not currently soliciting concepts for new questionnaire topi
 
 
 ### Concept Form
-To submit a questionnaire Concept, please submit the following information using the online [Concept Form](https://forms.gle/S3QaP26uj2cU2HVh8).
+To submit a Concept, please submit the following information using the online [Concept Form](https://forms.gle/S3QaP26uj2cU2HVh8).
 1.  Primary Contact Name, affiliation (institution, division or branch), email address 
 2.  Title of proposed module or topic 
 3.  Collaborators with affiliation (if none, leave blank)
