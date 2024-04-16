@@ -21,4 +21,4 @@ Proposals will be evaluated within 6 weeks by the Steering Committee. Evaluation
 
 There will be additional calls for proposals in the future.  
 
-Questions? Contact Marie-Josephe Horner, Aileen Cunnane, or [Julie Cusack](mailto:julie.cusack@nih.gov)
+Questions? Contact [Marie-Josephe Horner](mailto:mariejosephe.horner@nih.gov), [Aileen Cunnane](mailto:aileen.cunnane@nih.gov), or [Julie Cusack](mailto:julie.cusack@nih.gov)
