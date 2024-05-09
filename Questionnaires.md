@@ -66,18 +66,18 @@ The **Menstrual Cycle Survey** [(Word Doc.)](https://github.com/episphere/connec
 
 ***
 ### Quality of Life Survey
-The Quality of Life Survey is triggered 3 months post-verification. The survey consists of the PROMIS-29 Profile, and measures from the following additional domains: Satisfaction with Social Roles and Activities, Social Isolation, and Cognitive Function. The measures are in the _fixed, 4-item, short-form_ measurement type (v2.0) and are programmed and rendered in Quest. Response values are sent through the NCI license for the PROMIS API to calculate the participant t-score. Future repeat assessments will utilize the _Computer Adaptive Tests_ measurement type. PDFs of PROMIS measures are available on [HealthMeasures](https://www.healthmeasures.net/explore-measurement-systems/promis/obtain-administer-measures).  
+The Quality of Life Survey is triggered 3 months post-verification. The survey consists of the PROMIS-29 Profile, and measures from the following additional domains: Satisfaction with Social Roles and Activities, Social Isolation, and Cognitive Function. The measures are in the _fixed, 4-item, short-form_ measurement type and are programmed and rendered in Quest. Response values are sent through the NCI license for the PROMIS API to calculate the participant t-score. Future repeat assessments will utilize the _Computer Adaptive Tests_ measurement type. PDFs of PROMIS measures are available on [HealthMeasures](https://www.healthmeasures.net/explore-measurement-systems/promis/obtain-administer-measures).  
 
-**PROMIS-29**:
+**PROMIS-29 (v2.1)**:
 A collection of domains assessing anxiety, depression, fatigue, pain interference, physical function, sleep disturbance, and ability to participate in social roles and activities. The 1-item Pain Intensity question is omitted from the Quality of Life Survey. 
 
-**Satisfaction with Social Roles and Activities**:
+**Satisfaction with Social Roles and Activities (v2.0)**:
 domain assesses satisfaction with performing one’s usual social roles and activities
 
-**Social Isolation**:
+**Social Isolation (v2.0)**:
 domain assesses perceptions of being avoided, excluded, detached, disconnected from, or unknown by, others
 
-**Cognitive Function**:
+**Cognitive Function (v2.0)**:
 domain assesses mental acuity, concentration, verbal and nonverbal memory, verbal fluency, and perceived changes in these cognitive functions
 
     
