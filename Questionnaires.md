@@ -14,7 +14,7 @@ The baseline questionnaire consists of four modules.
 * Anthropometry 
 * Education & Occupation 
 
-**Module 2: Medications, Reproductive Health, Exercise, and Sleep** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%202.docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%202.pdf)
+**Module 2: Medications, Reproductive Health, Exercise, and Sleep**
 * Medications (Rx & OTC)
 * Menstrual Health, Pregnancy, & Fertility History
 * Hormone Medications, Contraceptives, & Therapy
@@ -22,7 +22,7 @@ The baseline questionnaire consists of four modules.
 * Sleep
 * Shift work
 
-**Module 3: Smoking, Alcohol, and Sun Exposure** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%203.docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%203.pdf)
+**Module 3: Smoking, Alcohol, and Sun Exposure**
 * Tobacco & Nicotine (Frequency & duration assessed by product type)
 * Cannabis (Frequency & duration assessed by product type)
 * Alcohol (Frequency & duration assessed by product type)
@@ -30,7 +30,7 @@ The baseline questionnaire consists of four modules.
 * Freckling
 * Natural eye, hair, & skin color 
 
-**Module 4: Where you Live and Work** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%204.docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%204.pdf)
+**Module 4: Where you Live and Work**
 * Residential, childhood, and seasonal/vacation home history
 * Home water source and use
 * Adult tap water intake and use
