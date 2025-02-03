@@ -6,7 +6,7 @@ Questionnaires are administered electronically through the [MyConnect PWA](https
 ### Baseline Questionnaire
 The baseline questionnaire consists of four modules. 
 
-**Module 1: Background and Overall Health** [(Word Doc.)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%201.docx) [(PDF)](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%201.pdf)
+**Module 1: Background and Overall Health**
 * Background Information (Age, Marital Status, Race/Ethnicity, 1st Language Spoken)
 * Sex & Gender (Sex Assigned at Birth, Organ Inventory, Gender Identity and Expression, Sexual Orientation)
 * Medical History (Surgeries, Non-Melanoma Skin Cancer, Diseases/Conditions)
