@@ -8,7 +8,6 @@ The baseline questionnaire consists of four modules.
 
 **Module 1: Background and Overall Health**
 * Background Information (Age, Marital Status, Race/Ethnicity, 1st Language Spoken)
-* Sex & Gender (Sex Assigned at Birth, Organ Inventory, Gender Identity and Expression, Sexual Orientation)
 * Medical History (Surgeries, Non-Melanoma Skin Cancer, Diseases/Conditions)
 * Family History of Cancer (Parents, Siblings, & Children)
 * Anthropometry 
