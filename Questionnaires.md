@@ -7,9 +7,9 @@ Questionnaires are administered electronically through the [MyConnect PWA](https
 The baseline questionnaire consists of four modules. 
 
 **Module 1: Background and Overall Health**
-* Background Information (Age, Marital Status, Race/Ethnicity, 1st Language Spoken)
-* Medical History (Surgeries, Non-Melanoma Skin Cancer, Diseases/Conditions)
-* Family History of Cancer (Parents, Siblings, & Children)
+* Background Information (age, marital status, race/ethnicity, 1st language spoken)
+* Medical History (surgeries, non-melanoma skin cancer, diseases/conditions)
+* Family History of Cancer (parents, siblings, & children)
 * Anthropometry 
 * Education & Occupation 
 
@@ -22,9 +22,9 @@ The baseline questionnaire consists of four modules.
 * Shift work
 
 **Module 3: Smoking, Alcohol, and Sun Exposure**
-* Tobacco & Nicotine (Frequency & duration assessed by product type)
-* Cannabis (Frequency & duration assessed by product type)
-* Alcohol (Frequency & duration assessed by product type)
+* Tobacco & Nicotine (frequency & duration assessed by product type)
+* Cannabis (frequency & duration assessed by product type)
+* Alcohol (frequency & duration assessed by product type)
 * Sun Exposure (sun burns, sunscreen, tanning bed use) 
 * Freckling
 * Natural eye, hair, & skin color 
@@ -33,7 +33,7 @@ The baseline questionnaire consists of four modules.
 * Residential, childhood, and seasonal/vacation home history
 * Home water source and use
 * Adult tap water intake and use
-* Work commute (For job in 2019 (Pre-Pandemic) & longest-held job)
+* Work commute (For job in 2019 (pre-pandemic) & longest-held job)
 * Student commute 
 
 ***
