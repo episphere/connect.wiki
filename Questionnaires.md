@@ -6,14 +6,15 @@ Questionnaires are administered electronically through the [MyConnect PWA](https
 ### Baseline Questionnaire
 The baseline questionnaire consists of four modules. 
 
-**Module 1: Background and Overall Health** ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%201.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%201.pdf))
+**Module 1: Background and Overall Health** - English:([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%201.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%201.pdf))
+Spanish: ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%201_Spanish.docx)) ([PDF](Spanish))
 * Background information (age, marital status, race/ethnicity, 1st language spoken)
 * Medical history (surgeries, non-melanoma skin cancer, diseases/conditions)
 * Family history of cancer (parents, siblings, & children)
 * Anthropometry 
 * Education & occupation
 
-**Module 2: Medications, Reproductive Health, Exercise, and Sleep** ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%202.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%202.pdf))
+**Module 2: Medications, Reproductive Health, Exercise, and Sleep** - English:([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%202.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%202.pdf)) Spanish: ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%202_Spanish.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%202_Spanish.pdf))
 * Medications (Rx & OTC)
 * Menstrual health, pregnancy, & fertility history
 * Hormone medications, contraceptives, & therapy
@@ -21,7 +22,7 @@ The baseline questionnaire consists of four modules.
 * Sleep
 * Shift work
 
-**Module 3: Smoking, Alcohol, and Sun Exposure** ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%203.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%203.pdf))
+**Module 3: Smoking, Alcohol, and Sun Exposure** - English: ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%203.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%203.pdf)) Spanish: ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%203_Spanish.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%203_Spanish.pdf))
 * Tobacco & nicotine (frequency & duration assessed by product type)
 * Cannabis (frequency & duration assessed by product type)
 * Alcohol (frequency & duration assessed by product type)
@@ -29,7 +30,7 @@ The baseline questionnaire consists of four modules.
 * Freckling
 * Natural eye, hair, & skin color 
 
-**Module 4: Where you Live and Work** ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%204.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%204.pdf))
+**Module 4: Where you Live and Work** - English: ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%204.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%204.pdf)) Spanish: ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%204_Spanish.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Baseline%20Survey%20-%20Module%204_Spanish.pdf))
 * Residential, childhood, and seasonal/vacation home history
 * Home water source and use
 * Adult tap water intake and use
@@ -44,7 +45,7 @@ The biospecimen questionnaires are triggered following sample donation. The **Bl
 The **COVID-19 Survey** is triggered along with blood and urine sample donation, regardless of the donation setting. Prior to 7/5/2023, the COVID-19 questions were part of the Blood, Urine, and Mouthwash Sample Survey and Blood and Urine Sample Survey. 
 The **Menstrual Cycle Survey** is triggered if participants report in Blood, Urine, and Mouthwash Sample Survey or Blood and Urine Sample Survey that they menstruated in the past 60 days. The following summarizes data collected by sample donation. 
 
-**Blood and Urine Data Collection** ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimens%20Survey%20-%20Clinical%20Collection%20(Blood%20%26%20Urine).docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimens%20Survey%20-%20Clinical%20Collection%20(Blood%20%26%20Urine).pdf))
+**Blood and Urine Data Collection** - English: ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimens%20Survey%20-%20Clinical%20Collection%20(Blood%20%26%20Urine).docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimens%20Survey%20-%20Clinical%20Collection%20(Blood%20%26%20Urine).pdf)) Spanish: ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimens%20Survey%20-%20Clinical%20Collection%20(Blood%20%26%20Urine)_Spanish.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimens%20Survey%20-%20Clinical%20Collection%20(Blood%20%26%20Urine)_Spanish.pdf))
 * Behavior Before Sample Donation
 * OTC Medication Use
 * Recent Menstrual Period History
@@ -52,7 +53,7 @@ The **Menstrual Cycle Survey** is triggered if participants report in Blood, Uri
 * Contraceptive Use & Hormone Therapy 
 * COVID-19 (Infections, Symptoms, Hospitalization, Long-term Effects, Vaccination)
 
-**Mouthwash Data Collection** ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimens%20Survey%20-%20At%20Home%20Mouthwash.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimens%20Survey%20-%20At%20Home%20Mouthwash.pdf))
+**Mouthwash Data Collection** - English: ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimens%20Survey%20-%20At%20Home%20Mouthwash.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimens%20Survey%20-%20At%20Home%20Mouthwash.pdf)) Spanish: ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimens%20Survey%20-%20At%20Home%20Mouthwash_Spanish.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Biospecimens%20Survey%20-%20At%20Home%20Mouthwash_Spanish.pdf))
 * Behavior Before Sample Donation 
 * Oral Hygiene Practices & Product Use
 * Tooth Loss
