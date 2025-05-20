@@ -66,6 +66,8 @@ The **Menstrual Cycle Survey** is triggered if participants report in Blood, Uri
 
 ***
 ### Quality of Life Survey
+English: ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Quality%20of%20Life.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Quality%20of%20Life.pdf)) Spanish: ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Quality%20of%20Life_Spanish.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Quality%20of%20Life_Spanish.pdf))
+
 The Quality of Life Survey is triggered 3 months post-verification. The survey consists of the PROMIS-29 Profile, and measures from the following additional domains: Satisfaction with Social Roles and Activities, Social Isolation, and Cognitive Function. The measures are in the _fixed, 4-item, short-form_ measurement type and are programmed and rendered in Quest. Response values are sent through the NCI license for the PROMIS API to calculate the participant t-score. Future repeat assessments will utilize the _Computer Adaptive Tests_ measurement type. PDFs of PROMIS measures are available on [HealthMeasures](https://www.healthmeasures.net/explore-measurement-systems/promis/obtain-administer-measures).  
 
 **PROMIS-29 (v2.1)**:
@@ -83,6 +85,12 @@ domain assesses mental acuity, concentration, verbal and nonverbal memory, verba
     
 ***
 
+### Cancer Screening History
+English: ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Cancer%20Screening%20History.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Cancer%20Screening%20History.pdf)) Spanish: ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Cancer%20Screening%20History_Spanish.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Cancer%20Screening%20History_Spanish.pdf))
+
+The Cancer Screening History questionnaire is released to participants 270 days (9 months) post-verification.  This questionnaire asks participants about tests they have received that may be used to screen for cancer. We suggest that participants review or gather their medical records before beginning this questionnaire.
+
+***
 
 ### Call for New Concepts
 The Connect Team is not currently soliciting concepts for new questionnaire topics and enhancements to existing questionnaire modules. For more information on submission requirements and future calls please visit the [Call for New Concepts](https://github.com/episphere/connect/wiki/Call-for-New-Concepts) page. 
