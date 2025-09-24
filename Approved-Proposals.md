@@ -60,6 +60,16 @@ The Connect Coordinating Center developed cloud-based software that automaticall
 
 ***
 
+### Title: Multiplex serology testing in the Connect for Cancer Prevention Cohort
+
+**Lay Summary:** Infectious agents play an important role in a wide range of diseases, including cancer. Large observational studies, including prospective cohort studies like Connect, are critical to evaluate the role of microbial agents in human carcinogenicity. While it can be difficult to detect the timepoint of a specific infection, antibody responses against bacterial and viral infections can serve as an indirect measure of exposure to infectious agents over the lifetime. We are evaluating a multiplex serology assay that can detect antibodies against a number of infectious agents in a subset of up to 9,000 Connect participants. We will evaluate the assay performance in Connect, estimate how common antibodies against different infectious agents occur in the Connect population, and study whether having antibodies is associated with demographic, geographic, and other factors that are assessed in Connect.
+
+**Lead Investigator(s):** Dr. Nicolas Wentzensen, NCI
+
+**Approval Date:** 10/21/2024
+
+***
+
 ### Title: Biospecimen collections for cancer etiology and prevention research in the Connect for Cancer Prevention Study: Rationale, approach, and key metrics
 
 **Lay Summary:** Biospecimens play an important role in studies on cancer causes and prevention. They can help understand the biological processes involved in cancer development, and they can be used for cancer risk assessment and early detection studies. The desire to collect many biospecimens to address these goals need to be weighed against the burden to study participants and the cost to collect, process, and store biospecimens in a large prospective cohort study. This manuscript describes the rationale of biospecimen collections for the different aims of Connect, and the implementation of biospecimen protocols with key metrics of success.
