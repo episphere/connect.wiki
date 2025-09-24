@@ -1,0 +1,79 @@
+### Title: “Anything to Help Find a Cure” or “It Doesn’t Seem Worth It”: Using Behavior Theory to understand motivation and barriers to observational cohort study participation
+
+**Lay Summary:** By systematically capturing and reflecting on how potential participants respond to our team’s Connect Study recruitment calls, we have an opportunity to better understand barriers and motivators to study participation. We documented comments made over the course of recruitment calls from both people who decided to and decided not to join Connect. We then analyzed these data to inform recruitment processes.
+
+**Lead Investigator(s):** Meghan JaKa, HealthPartners Institute
+
+**Approval Date:** 8/12/2025
+
+***
+
+### Title: Creating a Standardized EHR Analytics Data Source for the National Cancer Institute’s Connect for Cancer Prevention Study
+
+**Lay Summary:** Electronic health record (EHR) data contains valuable medical information that can advance cancer prevention research when combined with self-reported survey information. The Connect for Cancer Prevention study collects EHR data from healthcare sites nationwide in OMOP (Observational Medical Outcomes Partnership) format, but different sites use varying versions of the OMOP standard. 
+
+The Connect Coordinating Center developed cloud-based software that automatically validates, standardizes, and processes these different OMOP versions into a unified research database. This approach allows sites to contribute data in their existing OMOP format without requiring uniform standards. Our conference abstract and poster will demonstrate how this flexible framework enables scalable, large-scale multi-site medical research studies.
+
+**Lead Investigator(s):** Edward Frankenberger, NCI & Dr. Nicole Gerlanc, NCI
+
+**Approval Date:** 7/14/2025
+
+***
+
+### Title: The Connect for Cancer Prevention Study Biospecimen Appointment Self-scheduling - REDCap External Module – Poster Presentation REDCap Con 2024
+
+**Lay Summary:** The REDCap External Module (EM) developed for the Connect for Cancer Prevention Study, sponsored by the National Cancer Institute, streamlines self-scheduling of research lab appointments. Developed and integrated at HealthPartners, one of the study sites, it allows participants to self-schedule, cancel, and reschedule appointments via a mobile-responsive interface. From January to June 2024, 55% of completed appointments were scheduled through the module, enhancing user experience, and reducing scheduling calls to the study team by 41%. The module’s design supports efficient operations and can be repurposed at other Connect sites and for other studies, saving effort and resources.
+
+**Lead Investigator(s):** Vijayakumar Thirumalai, HealthPartners Institute
+
+**Approval Date:** 12/16/2024
+
+***
+
+### Title: Concordance between self-reported race/ethnicity and the KPGA Virtual Data Warehouse (VDW)
+
+**Lay Summary:** Running a concordance analysis of self-reported race/ethnicity data received via the Connect study and comparing that to the race/ethnicity data in KPGA’s Virtual Data Warehouse (VDW).
+
+**Lead Investigator(s):** Roxan Andre, Kaiser Permanente Georgia
+
+**Approval Date:** 12/3/2024
+
+***
+
+### Title: Standardized occupation coding for computer-assisted epidemiological research
+
+**Lay Summary:** The Connect for Cancer Prevention Study uses a novel approach to code jobs to standardized occupation codes (SOC). The questions job title and job tasks are used to predict potential SOC codes using an auto-coding algorithm called SOCcer. This populates a list of potential SOC codes from which the participant selects the best fitting classification or selects ‘none of the above’. We propose to evaluate the effectiveness of SOCcer-assisted coding within an online questionnaire and to identify potential improvements.
+
+**Lead Investigator(s):** Dr. Melissa Freisen, NCI
+
+**Approval Date:** 12/3/2024
+
+***
+
+### Title: Assessing Lifetime Cannabis Use in a Modern Epidemiologic Cohort
+
+**Lay Summary:** The study of cannabis use and disease has been hampered by a lack of data. We aim to describe the development of a questionnaire designed to evaluate lifetime cannabis use in the Connect for Cancer Prevention Study.  We adapted existing questionnaires focused on capturing tobacco cigarette use to assess use of common forms of cannabis. The cannabis questionnaire underwent extensive review, including focus group testing. It was deployed to Connect participants as part of the baseline survey, starting in 2022 and is available for others to use.  Assessing cannabis use in epidemiologic studies is needed to examine whether cannabis use is associated with cancer and other health outcomes.
+
+**Lead Investigator(s):** Dr. Neal Freedman, NCI
+
+**Approval Date:** 12/3/2024
+
+***
+
+### Title: Cardiovascular Epidemiology Research in the Connect for Cancer Prevention Study
+
+**Lay Summary:** Cancer and cardiovascular disease (CVD) share many of the same risk factors, which can lead to both conditions occurring together. Lifestyle habits like smoking, poor diet, lack of exercise, and excessive drinking increase the chances of developing both cancer and CVD. Conditions such as obesity, high blood pressure, and high cholesterol also play a role by causing inflammation and stress in the body, which contribute to the development of both diseases. In addition, environmental factors like pollution and exposure to certain chemicals can increase the risk of both. Some cancer treatments, such as chemotherapy and radiation, can also raise the risk of heart conditions. Understanding the connection between cancer and CVD is important for finding ways to prevent and treat both diseases together. An interim data release will provide rich learnings towards establishing the broad value of Connect beyond cancer research.
+
+**Lead Investigator(s):** Dr. Veronique Roger, NHLBI
+
+**Approval Date:** 10/21/2024
+
+***
+
+### Title: Biospecimen collections for cancer etiology and prevention research in the Connect for Cancer Prevention Study: Rationale, approach, and key metrics
+
+**Lay Summary:** Biospecimens play an important role in studies on cancer causes and prevention. They can help understand the biological processes involved in cancer development, and they can be used for cancer risk assessment and early detection studies. The desire to collect many biospecimens to address these goals need to be weighed against the burden to study participants and the cost to collect, process, and store biospecimens in a large prospective cohort study. This manuscript describes the rationale of biospecimen collections for the different aims of Connect, and the implementation of biospecimen protocols with key metrics of success.
+
+**Lead Investigator(s):** Dr. Nicolas Wentzensen, NCI
+
+**Approval Date:** 6/12/2023
