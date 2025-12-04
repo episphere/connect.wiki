@@ -52,16 +52,6 @@ The Connect Coordinating Center developed cloud-based software that automaticall
 
 ***
 
-### Title: Cardiovascular Epidemiology Research in the Connect for Cancer Prevention Study
-
-**Lay Summary:** Cancer and cardiovascular disease (CVD) share many of the same risk factors, which can lead to both conditions occurring together. Lifestyle habits like smoking, poor diet, lack of exercise, and excessive drinking increase the chances of developing both cancer and CVD. Conditions such as obesity, high blood pressure, and high cholesterol also play a role by causing inflammation and stress in the body, which contribute to the development of both diseases. In addition, environmental factors like pollution and exposure to certain chemicals can increase the risk of both. Some cancer treatments, such as chemotherapy and radiation, can also raise the risk of heart conditions. Understanding the connection between cancer and CVD is important for finding ways to prevent and treat both diseases together. An interim data release will provide rich learnings towards establishing the broad value of Connect beyond cancer research.
-
-**Lead Investigator(s):** Dr. Veronique Roger, NHLBI
-
-**Approval Date:** 10/21/2024
-
-***
-
 ### Title: Assessing Lifetime Cannabis Use in a Modern Epidemiologic Cohort
 
 **Lay Summary:** The study of cannabis use and disease has been hampered by a lack of data. We aim to describe the development of a questionnaire designed to evaluate lifetime cannabis use in the Connect for Cancer Prevention Study. We adapted existing questionnaires focused on capturing tobacco cigarette use to assess use of common forms of cannabis. The cannabis questionnaire underwent extensive review, including focus group testing. It was deployed to Connect participants as part of the baseline survey,
@@ -70,6 +60,16 @@ starting in 2022 and is available for others to use. Assessing cannabis use in e
 **Lead Investigator(s):** Dr. Neal Freedman, NCI
 
 **Approval Date:** 11/26/2024
+
+***
+
+### Title: Cardiovascular Epidemiology Research in the Connect for Cancer Prevention Study
+
+**Lay Summary:** Cancer and cardiovascular disease (CVD) share many of the same risk factors, which can lead to both conditions occurring together. Lifestyle habits like smoking, poor diet, lack of exercise, and excessive drinking increase the chances of developing both cancer and CVD. Conditions such as obesity, high blood pressure, and high cholesterol also play a role by causing inflammation and stress in the body, which contribute to the development of both diseases. In addition, environmental factors like pollution and exposure to certain chemicals can increase the risk of both. Some cancer treatments, such as chemotherapy and radiation, can also raise the risk of heart conditions. Understanding the connection between cancer and CVD is important for finding ways to prevent and treat both diseases together. An interim data release will provide rich learnings towards establishing the broad value of Connect beyond cancer research.
+
+**Lead Investigator(s):** Dr. Veronique Roger, NHLBI
+
+**Approval Date:** 10/21/2024
 
 ***
 
