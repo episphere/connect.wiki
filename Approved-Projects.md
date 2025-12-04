@@ -62,6 +62,16 @@ The Connect Coordinating Center developed cloud-based software that automaticall
 
 ***
 
+### Title: Initial study invitation letter experiment based on COM-B (Letter experiment)  
+
+**Lay Summary:** This study tested different messages in invitation letters to see which ones encourage more people to join the Connect for Cancer Prevention Study. Using ideas from behavior change theory, five message versions were compared across several sites. The goal was to learn which messages work best overall and for different groups of people.
+
+**Lead Investigator(s):** Dr. Jeanette Ziegenfuss, HealthPartners Institute 
+
+**Approval Date:** 12/3/2024
+
+***
+
 ### Title: Assessing Lifetime Cannabis Use in a Modern Epidemiologic Cohort
 
 **Lay Summary:** The study of cannabis use and disease has been hampered by a lack of data. We aim to describe the development of a questionnaire designed to evaluate lifetime cannabis use in the Connect for Cancer Prevention Study. We adapted existing questionnaires focused on capturing tobacco cigarette use to assess use of common forms of cannabis. The cannabis questionnaire underwent extensive review, including focus group testing. It was deployed to Connect participants as part of the baseline survey,
