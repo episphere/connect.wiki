@@ -62,6 +62,17 @@ The Connect Coordinating Center developed cloud-based software that automaticall
 
 ***
 
+### Title: Assessing Lifetime Cannabis Use in a Modern Epidemiologic Cohort
+
+**Lay Summary:** The study of cannabis use and disease has been hampered by a lack of data. We aim to describe the development of a questionnaire designed to evaluate lifetime cannabis use in the Connect for Cancer Prevention Study. We adapted existing questionnaires focused on capturing tobacco cigarette use to assess use of common forms of cannabis. The cannabis questionnaire underwent extensive review, including focus group testing. It was deployed to Connect participants as part of the baseline survey,
+starting in 2022 and is available for others to use. Assessing cannabis use in epidemiologic studies is needed to examine whether cannabis use is associated with cancer and other health outcomes.
+
+**Lead Investigator(s):** Dr. Neal Freedman, NCI
+
+**Approval Date:** 11/26/2024
+
+***
+
 ### Title: Multiplex serology testing in the Connect for Cancer Prevention Cohort
 
 **Lay Summary:** Infectious agents play an important role in a wide range of diseases, including cancer. Large observational studies, including prospective cohort studies like Connect, are critical to evaluate the role of microbial agents in human carcinogenicity. While it can be difficult to detect the timepoint of a specific infection, antibody responses against bacterial and viral infections can serve as an indirect measure of exposure to infectious agents over the lifetime. We are evaluating a multiplex serology assay that can detect antibodies against a number of infectious agents in a subset of up to 9,000 Connect participants. We will evaluate the assay performance in Connect, estimate how common antibodies against different infectious agents occur in the Connect population, and study whether having antibodies is associated with demographic, geographic, and other factors that are assessed in Connect.
