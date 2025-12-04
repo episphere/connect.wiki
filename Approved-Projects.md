@@ -2,6 +2,16 @@
 
 ### Title: Boosting Male Participation: Exploring Motivation and Strategies for Participation in Research
 
+**Lay Summary:** We conducted interviews to better understand how to increase male participation in observational studies, focusing on the Connect for Cancer Prevention Study. We explored attitudes toward research, preferences for learning about new study opportunities, and strategies for engaging men in research. The analysis will identify key themes and inform recommendations for improving male engagement in research.
+
+**Lead Investigator(s):** Roxan Andre, Kaiser Permanente Georgia
+
+**Approval Date:** 10/21/2025
+
+***
+
+### Title: Boosting Male Participation: Exploring Motivation and Strategies for Participation in Research
+
 **Lay Summary:** Getting men to join long-term health studies is crucial for advancing medical research and improving public health. We conducted individual and group interviews to understand how to increase male participation in studies like the Connect for Cancer Prevention Study. Our goals were to learn what motivates men to join, develop better recruitment strategies, and find ways to keep current male participants engaged over time. We interviewed male Kaiser Permanente Northwest members—both study participants enrolled in the Connect study and those eligible to join.
 
 **Lead Investigator(s):** Dea Papajorgji-Taylor, Kaiser Permanente NW 
