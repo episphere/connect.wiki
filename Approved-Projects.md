@@ -22,6 +22,16 @@ The Connect Coordinating Center developed cloud-based software that automaticall
 
 ***
 
+### Title: Understanding participation and potential bias in a large national cancer prevention cohort
+
+**Lay Summary:** The purpose of this study is to describe who participates in the Connect for Cancer Prevention Study. Using electronic health records, we examine patterns in consent, survey completion, record sharing and biospecimen donation in one Connect recruitment site over the first years of study recruitment.
+
+**Lead Investigator(s):** Dr. Jeanette Ziegenfuss, HealthPartners Institute 
+
+**Approval Date:** 4/23/2025
+
+***
+
 ### Title: The Role of Individual Research Participation in a Learning Health System
 
 **Lay Summary:** This study worked with stakeholders to start building a conceptual model for understanding how research participation affects patients and health systems. Using two types of survey data—from research participants and health plan members—we tested the model’s usefulness. This early work lays the foundation for measuring individual and organizational impacts of participation.
