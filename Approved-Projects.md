@@ -22,6 +22,16 @@ The Connect Coordinating Center developed cloud-based software that automaticall
 
 ***
 
+### Title: The Role of Individual Research Participation in a Learning Health System
+
+**Lay Summary:** This study worked with stakeholders to start building a conceptual model for understanding how research participation affects patients and health systems. Using two types of survey data—from research participants and health plan members—we tested the model’s usefulness. This early work lays the foundation for measuring individual and organizational impacts of participation.
+
+**Lead Investigator(s):** Dr. Jeanette Ziegenfuss, HealthPartners Institute 
+
+**Approval Date:** 3/13/2025  
+
+***
+
 ### Title: The Connect for Cancer Prevention Study Biospecimen Appointment Self-scheduling - REDCap External Module – Poster Presentation REDCap Con 2024
 
 **Lay Summary:** The REDCap External Module (EM) developed for the Connect for Cancer Prevention Study, sponsored by the National Cancer Institute, streamlines self-scheduling of research lab appointments. Developed and integrated at HealthPartners, one of the study sites, it allows participants to self-schedule, cancel, and reschedule appointments via a mobile-responsive interface. From January to June 2024, 55% of completed appointments were scheduled through the module, enhancing user experience, and reducing scheduling calls to the study team by 41%. The module’s design supports efficient operations and can be repurposed at other Connect sites and for other studies, saving effort and resources.
