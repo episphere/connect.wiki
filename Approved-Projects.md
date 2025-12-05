@@ -1,5 +1,15 @@
 ## Existing data ('dry data') from the Connect for Cancer Prevention Study are available to bona fide researchers who completed the proposal review process. The Connect Resource Access Committee reviews proposals to ensure that the research is aligned with the Connect IRB-approved [consent](https://github.com/episphere/connect/blob/master/About%20Connect/000034_Connect_ModelInformedConsent_LongForm_V0.05_12202023.pdf) and [protocol](https://github.com/episphere/connect/blob/master/About%20Connect/000034_Connect_Protocol_V0.11_03082024.docx). Proposals are not reviewed for scientific value or potential overlap with other approved proposals. Below is a list of reviewed and approved proposals:
 
+### Title: Evaluating Recruitment Strategies for a Longitudinal Cohort Recruitment Across Four Geographically Diverse Integrated Healthcare Systems
+
+**Lay Summary:** This project will describe the methods and results of four recruitment strategies the Connect Kaiser Permanente regions piloted.  This work is useful to understand how such strategies could impact Connect enrollment and participation at Kaiser Permanente Colorado, Northwest, Georgia, and Hawaii. The four recruitment approaches include: 1. a combination of text, email, and brochure outreach; 2. phone outreach; 3. in-person recruitment at select Kaiser Permanente clinics via Connect study team members; and 4. MyChart messaging via the Kaiser Permanente patient portal.
+
+**Lead Investigator(s):** Larissa White, Kaiser Permanente Colorado
+
+**Approval Date:** 12/05/2025
+
+***
+
 ### Title: Boosting Male Participation: Exploring Motivation and Strategies for Participation in Research
 
 **Lay Summary:** We conducted interviews to better understand how to increase male participation in observational studies, focusing on the Connect for Cancer Prevention Study. We explored attitudes toward research, preferences for learning about new study opportunities, and strategies for engaging men in research. The analysis will identify key themes and inform recommendations for improving male engagement in research.
