@@ -4,9 +4,9 @@
 
 # General Principles
 
-# Principles for Utilizing Biospecimen Resources
+# Principles for Use of Personal Identifying Identifiers
 
-# Principles for Linking HIPAA Identifiers
+# Priorities for Utilizing Biospecimen Resources
 
 # Publication Policy
  
