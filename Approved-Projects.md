@@ -1,4 +1,4 @@
-### Existing data ('dry data') from the Connect for Cancer Prevention Study are available to bona fide researchers who completed the proposal review process. The Connect Resource Access Committee reviews proposals to ensure that the research is aligned with the Connect IRB-approved [consent](https://github.com/episphere/connect/blob/master/About%20Connect/000034_Connect_ModelInformedConsent_LongForm_V0.05_12202023.pdf) and [protocol](https://github.com/episphere/connect/blob/master/About%20Connect/000034_Connect_Protocol_V0.11_03082024.docx). Proposals are not reviewed for scientific value or potential overlap with other approved proposals. Below is a list of reviewed and approved proposals:
+### Existing data ('dry data') from the Connect for Cancer Prevention Study are used currently for projects internal to the Connect Study Team. Below is a list of reviewed and approved proposals:
 
 #### Title: Evaluating Recruitment Strategies for a Longitudinal Cohort Recruitment Across Four Geographically Diverse Integrated Healthcare Systems
 
