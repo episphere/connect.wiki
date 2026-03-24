@@ -89,8 +89,3 @@ domain assesses mental acuity, concentration, verbal and nonverbal memory, verba
 English: ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Cancer%20Screening%20History.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Cancer%20Screening%20History.pdf)) Spanish: ([Word Doc.](https://github.com/episphere/connect/blob/master/questionnaires/Cancer%20Screening%20History_Spanish.docx)) ([PDF](https://github.com/episphere/connect/blob/master/questionnaires/Cancer%20Screening%20History_Spanish.pdf))
 
 The Cancer Screening History questionnaire is released to participants 270 days (9 months) post-verification.  This questionnaire asks participants about tests they have received that may be used to screen for cancer. We suggest that participants review or gather their medical records before beginning this questionnaire.
-
-***
-
-### Call for New Concepts
-The Connect Team is not currently soliciting concepts for new questionnaire topics and enhancements to existing questionnaire modules. For more information on submission requirements and future calls please visit the [Call for New Concepts](https://github.com/episphere/connect/wiki/Call-for-New-Concepts) page. 
