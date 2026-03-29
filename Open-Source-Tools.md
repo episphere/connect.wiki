@@ -6,4 +6,4 @@
 
 ### [epiDonate](https://episphere.github.io/donate/)
 
-### [Quest - Questionnaire rendering tool] (https://github.com/episphere/quest)
+### [Quest:Questionnaire rendering tool] (https://github.com/episphere/quest)
