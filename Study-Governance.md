@@ -5,17 +5,17 @@ Subcommittees of Steering Committee: Six Subcommittees represent the major means
 
 Working Groups: Development of specific scientific and technical details of infrastructure enhancements occur through Working Groups with direct involvement of relevant Subcommittees. Working Groups are led by the enhancement nominator or delegate and include experts from NIH, sites, and/or broader scientific community. Working Group progress is monitored in one or more assigned Subcommittees and facilitated by the CCC. 
 
-# Executive Committee
+## Executive Committee
 The Executive Committee is comprised of the members of the Steering Committee as well as the PI of each of the partnering recruitment sites and the leaders of the Participant Advisory Board and the Support Services contract. The Executive Committee is tasked with monitoring and discussing strategies to enhancement study recruitment and completion of study activities as well as recommending scientific and operational scope of Connect infrastructure including enhancements.  The Executive Committee is chaired by the Senior Scientist and a site PI with an annual rotation of available PIs. 
 
-# Resource Access Committee (RAC)
+## Resource Access Committee (RAC)
 The RAC is responsible for approving the process and review parameters for approving access to the data, biospecimen and other Connect resources for scientific utilization. RAC representatives include members of the Connect Coordinating Center, Executive Committee, and PAB, and is expected to expand over time to include experts in ethics, biospecimens, among others. The RAC is chaired by the Senior Scientist and supported by the CCC Lead of Resource Access. 
 
-# International Scientific Advisory Board (ISAB)
+## International Scientific Advisory Board (ISAB)
 The ISAB is an external group of experts composed of ten to twelve senior epidemiologists and clinicians who were selected for their expertise in the design of large cohort studies, clinical trials, and biobanks, as well as their expertise in engaging diverse populations. ISAB shares scientific input with the CCC and Executive leadership on study activities including digital recruitment of participants, long-term participant engagement, enhancement of cohort diversity, collection of biospecimens, return of research results, data ecosystem, and engagement with the broader scientific community. ISAB members provide consultation ad hoc and at meetings held once per year. Members may be rotated off after serving 2-3 years, at the discretion of the Steering Committee and Governing Board. 
 
-# Participant Advisory Board (PAB)
+## Participant Advisory Board (PAB)
 The PAB is composed of at least two members or patients from each of the 10 partnering recruitment healthcare sites. The PAB advises the CCC and Executive leadership on the interests and needs of their communities, shares layperson feedback on study materials, and participates in the discussion of additional study enhancements. Members may discuss and strategize on participant recruitment and engagement; review materials such as e-consent screens and questionnaires for language, tone, and comprehension; and share input on during the early stages of study design for follow-up activities, such as additional biospecimen collections, as well as research proposals for use of data, biospecimens, or enhancements. 
 
-# Connect Coordinating Center (CCC)
+## Connect Coordinating Center (CCC)
 The CCC is responsible for operationalizing and managing the cohort infrastructure and enhancements. This includes organizing development of scientific proposals; leading protocol development and study operations; managing all aspects of participant recruitment, retention, communication, and study activities; coordinating resource utilization; monitoring study progress and budget; managing coordination and contracts with partnering sites, support services and laboratories, and biorepository; and, coordinating communication and activities with the NIH IRB study approvals. The CCC is overseen by the Senior Scientist and CCC Team Leads of the six core areas (Scientific Development, Study Operations, Analytics, Participant Engagement and Communications, Resource Access, and DevOps). Each team includes support staff that coordinate and perform specific duties. The multidisciplinary team is comprised of epidemiologist, data scientists, biostatisticians, project managers, and software developers as part of DCEG. 
