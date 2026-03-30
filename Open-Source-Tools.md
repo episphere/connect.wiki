@@ -1,6 +1,6 @@
 ### [Current version of Concept ID software](https://episphere.github.io/conceptGithubActions/web/) - [Live app repository](https://github.com/episphere/conceptGithubActions)
 
-### [Concept ID software in development](https://analyticsphere.github.io/CIDTool/) - [Live app repository](https://github.com/NCI-C4CP/CIDTool)
+### [Concept ID software in development](https://nci-c4cp.github.io/CIDTool/) - [Live app repository](https://github.com/NCI-C4CP/CIDTool)
 
 ### [QC code](https://github.com/Analyticsphere/qaqc_testing)
 
