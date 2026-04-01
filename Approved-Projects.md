@@ -10,7 +10,7 @@
 
 ***
 
-#### Title: Evaluating Recruitment Strategies for a Longitudinal Cohort Recruitment Across Four Geographically Diverse Integrated Healthcare Systems
+### Title: Evaluating Recruitment Strategies for a Longitudinal Cohort Recruitment Across Four Geographically Diverse Integrated Healthcare Systems
 
 **Lay Summary:** This project will describe the methods and results of four recruitment strategies the Connect Kaiser Permanente regions piloted.  This work is useful to understand how such strategies could impact Connect enrollment and participation at Kaiser Permanente Colorado, Northwest, Georgia, and Hawaii. The four recruitment approaches include: 1. a combination of text, email, and brochure outreach; 2. phone outreach; 3. in-person recruitment at select Kaiser Permanente clinics via Connect study team members; and 4. MyChart messaging via the Kaiser Permanente patient portal.
 
