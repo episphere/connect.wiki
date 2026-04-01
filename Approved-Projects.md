@@ -1,5 +1,15 @@
 ### Existing data ('dry data') from the Connect for Cancer Prevention Study are used currently for projects internal to the Connect Study Team. Below is a list of reviewed and approved proposals:
 
+### Title: Characterizing Genetic Data in the Connect for Cancer Prevention Study 
+
+**Lay Summary:** This project establishes the foundation for genetic research within the Connect Study by detailing how biological samples are processed into high-quality genetic data. We will document the rigorous steps used to clean and verify the genetic information, ensuring its accuracy for the scientific community. By mapping the genetic backgrounds of participants, we demonstrate that the study represents a wide range of global ancestries, which is essential for making health discoveries that apply to everyone. Finally, we will validate this resource by replicating established genetic findings and risk models. The foundational work of this project will ensure that the genetic data collected from Connect participants can be used by researchers to better understand cancer risk.
+
+**Lead Investigator(s):** Jayati Sharma, Mitchell Machiela, Phillip Kraft
+
+**Approval Date:** March 27, 2026
+
+***
+
 #### Title: Evaluating Recruitment Strategies for a Longitudinal Cohort Recruitment Across Four Geographically Diverse Integrated Healthcare Systems
 
 **Lay Summary:** This project will describe the methods and results of four recruitment strategies the Connect Kaiser Permanente regions piloted.  This work is useful to understand how such strategies could impact Connect enrollment and participation at Kaiser Permanente Colorado, Northwest, Georgia, and Hawaii. The four recruitment approaches include: 1. a combination of text, email, and brochure outreach; 2. phone outreach; 3. in-person recruitment at select Kaiser Permanente clinics via Connect study team members; and 4. MyChart messaging via the Kaiser Permanente patient portal.
