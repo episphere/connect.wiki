@@ -4,7 +4,7 @@
 
 # General Principles
 
-# Principles for Use of Personal Identifying Identifiers
+# Principles for Use of Personally Identifiable Information
 
 # Priorities for Utilizing Biospecimen Resources
 
