@@ -116,7 +116,7 @@ The Connect Coordinating Center developed cloud-based software that automaticall
 
 **Lay Summary:** This study tested different messages in invitation letters to see which ones encourage more people to join the Connect for Cancer Prevention Study. Using ideas from behavior change theory, five message versions were compared across several sites. The goal was to learn which messages work best overall and for different groups of people.
 
-**Lead Investigator(s):** Dr. Jeanette Ziegenfuss, HealthPartners 
+**Lead Investigator(s):** Dr. Jeanette Ziegenfuss, HealthPartners Institute
 
 **Approval Date:** 12/3/2024
 
