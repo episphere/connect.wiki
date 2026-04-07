@@ -1,12 +1,14 @@
 # CURRENTLY UNDER DEVELOPMENT
 
-# Types of Resources
+## Current Status
 
-# General Principles
+## Types of Resources
 
-# Principles for Use of Personally Identifiable Information
+## General Principles
 
-# Priorities for Utilizing Biospecimen Resources
+## Principles for Use of Personally Identifiable Information
 
-# Publication Policy
+## Priorities for Utilizing Biospecimen Resources
+
+## Publication Policy
  
