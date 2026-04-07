@@ -4,7 +4,7 @@
 
 **Lay Summary:** This project establishes the foundation for genetic research within the Connect Study by detailing how biological samples are processed into high-quality genetic data. We will document the rigorous steps used to clean and verify the genetic information, ensuring its accuracy for the scientific community. By mapping the genetic backgrounds of participants, we demonstrate that the study represents a wide range of global ancestries, which is essential for making health discoveries that apply to everyone. Finally, we will validate this resource by replicating established genetic findings and risk models. The foundational work of this project will ensure that the genetic data collected from Connect participants can be used by researchers to better understand cancer risk.
 
-**Lead Investigator(s):** Jayati Sharma, Mitchell Machiela, Phillip Kraft
+**Lead Investigator(s):** Jayati Sharma, Mitchell Machiela, Phillip Kraft, National Cancer Institute
 
 **Approval Date:** March 27, 2026
 
@@ -56,7 +56,7 @@
 
 The Connect Coordinating Center developed cloud-based software that automatically validates, standardizes, and processes these different OMOP versions into a unified research database. This approach allows sites to contribute data in their existing OMOP format without requiring uniform standards. Our conference abstract and poster will demonstrate how this flexible framework enables scalable, large-scale multi-site medical research studies.
 
-**Lead Investigator(s):** Edward Frankenberger, NCI & Dr. Nicole Gerlanc, NCI
+**Lead Investigator(s):** Edward Frankenberger & Dr. Nicole Gerlanc, National Cancer Institute
 
 **Approval Date:** 7/14/2025
 
@@ -106,7 +106,7 @@ The Connect Coordinating Center developed cloud-based software that automaticall
 
 **Lay Summary:** The Connect for Cancer Prevention Study uses a novel approach to code jobs to standardized occupation codes (SOC). The questions job title and job tasks are used to predict potential SOC codes using an auto-coding algorithm called SOCcer. This populates a list of potential SOC codes from which the participant selects the best fitting classification or selects ‘none of the above’. We propose to evaluate the effectiveness of SOCcer-assisted coding within an online questionnaire and to identify potential improvements.
 
-**Lead Investigator(s):** Dr. Melissa Freisen, NCI
+**Lead Investigator(s):** Dr. Melissa Freisen, National Cancer Institute
 
 **Approval Date:** 12/3/2024
 
@@ -116,7 +116,7 @@ The Connect Coordinating Center developed cloud-based software that automaticall
 
 **Lay Summary:** This study tested different messages in invitation letters to see which ones encourage more people to join the Connect for Cancer Prevention Study. Using ideas from behavior change theory, five message versions were compared across several sites. The goal was to learn which messages work best overall and for different groups of people.
 
-**Lead Investigator(s):** Dr. Jeanette Ziegenfuss, HealthPartners Institute 
+**Lead Investigator(s):** Dr. Jeanette Ziegenfuss, HealthPartners 
 
 **Approval Date:** 12/3/2024
 
@@ -127,7 +127,7 @@ The Connect Coordinating Center developed cloud-based software that automaticall
 **Lay Summary:** The study of cannabis use and disease has been hampered by a lack of data. We aim to describe the development of a questionnaire designed to evaluate lifetime cannabis use in the Connect for Cancer Prevention Study. We adapted existing questionnaires focused on capturing tobacco cigarette use to assess use of common forms of cannabis. The cannabis questionnaire underwent extensive review, including focus group testing. It was deployed to Connect participants as part of the baseline survey,
 starting in 2022 and is available for others to use. Assessing cannabis use in epidemiologic studies is needed to examine whether cannabis use is associated with cancer and other health outcomes.
 
-**Lead Investigator(s):** Dr. Neal Freedman, NCI
+**Lead Investigator(s):** Dr. Neal Freedman, National Cancer Institute
 
 **Approval Date:** 11/26/2024
 
@@ -137,7 +137,7 @@ starting in 2022 and is available for others to use. Assessing cannabis use in e
 
 **Lay Summary:** Cancer and cardiovascular disease (CVD) share many of the same risk factors, which can lead to both conditions occurring together. Lifestyle habits like smoking, poor diet, lack of exercise, and excessive drinking increase the chances of developing both cancer and CVD. Conditions such as obesity, high blood pressure, and high cholesterol also play a role by causing inflammation and stress in the body, which contribute to the development of both diseases. In addition, environmental factors like pollution and exposure to certain chemicals can increase the risk of both. Some cancer treatments, such as chemotherapy and radiation, can also raise the risk of heart conditions. Understanding the connection between cancer and CVD is important for finding ways to prevent and treat both diseases together. An interim data release will provide rich learnings towards establishing the broad value of Connect beyond cancer research.
 
-**Lead Investigator(s):** Dr. Veronique Roger, NHLBI
+**Lead Investigator(s):** Dr. Veronique Roger, National Heart, Lung, and Blood Institute
 
 **Approval Date:** 10/21/2024
 
@@ -147,7 +147,7 @@ starting in 2022 and is available for others to use. Assessing cannabis use in e
 
 **Lay Summary:** Infectious agents play an important role in a wide range of diseases, including cancer. Large observational studies, including prospective cohort studies like Connect, are critical to evaluate the role of microbial agents in human carcinogenicity. While it can be difficult to detect the timepoint of a specific infection, antibody responses against bacterial and viral infections can serve as an indirect measure of exposure to infectious agents over the lifetime. We are evaluating a multiplex serology assay that can detect antibodies against a number of infectious agents in a subset of up to 9,000 Connect participants. We will evaluate the assay performance in Connect, estimate how common antibodies against different infectious agents occur in the Connect population, and study whether having antibodies is associated with demographic, geographic, and other factors that are assessed in Connect.
 
-**Lead Investigator(s):** Dr. Nicolas Wentzensen, NCI
+**Lead Investigator(s):** Dr. Nicolas Wentzensen, National Cancer Institute
 
 **Approval Date:** 10/21/2024
 
@@ -157,6 +157,6 @@ starting in 2022 and is available for others to use. Assessing cannabis use in e
 
 **Lay Summary:** Biospecimens play an important role in studies on cancer causes and prevention. They can help understand the biological processes involved in cancer development, and they can be used for cancer risk assessment and early detection studies. The desire to collect many biospecimens to address these goals need to be weighed against the burden to study participants and the cost to collect, process, and store biospecimens in a large prospective cohort study. This manuscript describes the rationale of biospecimen collections for the different aims of Connect, and the implementation of biospecimen protocols with key metrics of success.
 
-**Lead Investigator(s):** Dr. Nicolas Wentzensen, NCI
+**Lead Investigator(s):** Dr. Nicolas Wentzensen, National Cancer Institute
 
 **Approval Date:** 6/12/2023
