@@ -1,4 +1,4 @@
-### Existing data from the Connect for Cancer Prevention Study are used currently for projects internal to the Connect Study Team. Below is a list of approved proposals:
+### Below is a list of projects related to the Connect for Cancer Prevention Study.  Currently only projects internal to the Connect Study Team are approved.
 
 ### Title: Characterizing Genetic Data in the Connect for Cancer Prevention Study 
 
