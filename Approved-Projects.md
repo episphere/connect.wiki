@@ -1,4 +1,4 @@
-### Existing data ('dry data') from the Connect for Cancer Prevention Study are used currently for projects internal to the Connect Study Team. Below is a list of reviewed and approved proposals:
+### Existing data from the Connect for Cancer Prevention Study are used currently for projects internal to the Connect Study Team. Below is a list of approved proposals:
 
 ### Title: Characterizing Genetic Data in the Connect for Cancer Prevention Study 
 
