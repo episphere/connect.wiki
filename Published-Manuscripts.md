@@ -42,3 +42,11 @@ Almeida JS, Patel B, Russ DE, Bhawsar P, Saint-Maurice PF, Matthews C, Anand A, 
 O'Donnell T, Weinstein S, Yano Y, Albert P, Black A, Brotzman M, Diaz-Mayoral N, Shreves A, Gerlanc N, Wyatt K, Gaudet MM, Abnet C, Wentzensen N
 
 (2025) Journal of Proteome Research
+
+***
+
+### [Boosting Male Participation in Research: Exploring Motivation, Engagement, and Retention Efforts](https://www.thepermanentejournal.org/doi/10.7812/TPP/26.097)
+
+Papajorgji-Taylor D, Muessig K, Francisco M, Schmidt M
+
+(2026) The Permanente Journal
