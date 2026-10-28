@@ -51,7 +51,7 @@ Original Proposal: [2020-001](https://nih.app.box.com/file/2240663431154?s=bagjz
 
 ***
 
-### [Boosting Male Participation in Research: Exploring Motivation, Engagement, and Retention Efforts](﻿﻿https://pubmed.ncbi.nlm.nih.gov/42897945/)
+### [Boosting Male Participation in Research: Exploring Motivation, Engagement, and Retention Efforts](https://pubmed.ncbi.nlm.nih.gov/42897945/)
 
 Papajorgji-Taylor D, Muessig K, Francisco M, Schmidt M
 
