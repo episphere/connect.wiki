@@ -11,6 +11,8 @@ Gander JC, Maiyani M, White LL, Sterrett AT, Guney B, Pawloski PA, DeFor T, Olse
 Yano Y, Vogtmann E, Shreves AH, Weinstein SJ, Black A, Diaz-Mayoral N, Wan Y, Zhou W, Hua X, Dagnall CL, Hutchinson A, Jones K, Hicks BD, Wyatt K, Brotzman M, Gerlanc N, Huang W-Y, Albert PS, Wentzensen N, Abnet CC
 
 (2023) PLOS One
+
+Original Proposal: [2020-001](https://nih.app.box.com/file/2240663431154?s=bagjzs5t9icn0sl9m5ceyedjogy98rpr)
 ***
 
 ### [The influence of pre-analytical processing conditions on B vitamers, amino acids, and diabetes-related biomarkers measured in blood](https://pubmed.ncbi.nlm.nih.gov/36622937/)
@@ -18,6 +20,8 @@ Yano Y, Vogtmann E, Shreves AH, Weinstein SJ, Black A, Diaz-Mayoral N, Wan Y, Zh
 Michels KA, Weinstein SJ, Albert PS, Black A, Brotzman M, Diaz-Mayoral NA, Gerlanc N, Huanh W-Y, Sampson JN, Shreves A, Ueland PM, Wyatt K, Wentzensen N, Abnet CC
 
 (2023) Biopreservation and Biobanking
+
+Original Proposal: [2020-001](https://nih.app.box.com/file/2240663431154?s=bagjzs5t9icn0sl9m5ceyedjogy98rpr)
 
 ***
 
@@ -43,9 +47,11 @@ O'Donnell T, Weinstein S, Yano Y, Albert P, Black A, Brotzman M, Diaz-Mayoral N,
 
 (2025) Journal of Proteome Research
 
+Original Proposal: [2020-001](https://nih.app.box.com/file/2240663431154?s=bagjzs5t9icn0sl9m5ceyedjogy98rpr)
+
 ***
 
-### [Boosting Male Participation in Research: Exploring Motivation, Engagement, and Retention Efforts](https://www.thepermanentejournal.org/doi/10.7812/TPP/26.097)
+### [Boosting Male Participation in Research: Exploring Motivation, Engagement, and Retention Efforts](﻿﻿https://pubmed.ncbi.nlm.nih.gov/42897945/)
 
 Papajorgji-Taylor D, Muessig K, Francisco M, Schmidt M
 
