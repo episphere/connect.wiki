@@ -2,17 +2,10 @@
 
 ### Title: Recall of Study Materials at Phone Outreach
 
-**Why this research is needed:** Studies often send information by mail or email before
-calling people about joining. Justification of this method assumes that mailings and emails
-are received and the information retained. This may not be the true, and knowing more
+**Why this research is needed:** Studies often send information by mail or email before calling people about joining. Justification of this method assumes that mailings and emails are received and the information retained. This may not be the true, and knowing more
 could help study teams use their time and money better.\
-**Purpose of this Study:** To see whether people who remember the mailed or emailed
-information are more likely to agree to join the Connect for Cancer Prevention Study. We will
-also look at whether the type of outreach (mail, email, or both) changes how likely people
-are to remember it.\
-**Why this matters:** If remembering the first outreach leads to better results, and we learn
-which kind of outreach helps people remember, study teams can reach and recruit people
-more efficiently.
+**Purpose of this Study:** To see whether people who remember the mailed or emailed information are more likely to agree to join the Connect for Cancer Prevention Study. We will also look at whether the type of outreach (mail, email, or both) changes how likely people are to remember it.\
+**Why this matters:** If remembering the first outreach leads to better results, and we learn which kind of outreach helps people remember, study teams can reach and recruit people more efficiently.
 
 **Lead Investigator(s):** Rachael Rivard, Health Partners
 
@@ -22,17 +15,9 @@ more efficiently.
 
 ### Title: Finding Better Ways to Invite People to Join Connect
 
-**Why this research is needed:** The Connect for Cancer Prevention Study needs many
-volunteers to help researchers learn what causes cancer and how to prevent it. People may
-respond differently when they are invited by mail, email, or phone. We need to know which
-approaches encourage more people to join while making good use of study funds.\
-**Purpose of this Study:** This study will compare different orders of mail, email, and phone
-invitations at one recruitment site. The goal is to learn which approaches are most helpful
-for inviting people to join Connect.\
-**Why this matters:** The results may help Connect and other large studies reach volunteers
-more effectively and use research funds wisely. Stronger recruitment can help researchers
-build the large, diverse study groups needed to better understand cancer and improve
-prevention.
+**Why this research is needed:** The Connect for Cancer Prevention Study needs many volunteers to help researchers learn what causes cancer and how to prevent it. People may respond differently when they are invited by mail, email, or phone. We need to know which approaches encourage more people to join while making good use of study funds.\
+**Purpose of this Study:** This study will compare different orders of mail, email, and phone invitations at one recruitment site. The goal is to learn which approaches are most helpful for inviting people to join Connect.\
+**Why this matters:** The results may help Connect and other large studies reach volunteers more effectively and use research funds wisely. Stronger recruitment can help researchers build the large, diverse study groups needed to better understand cancer and improve prevention.
 
 **Lead Investigator(s):** Ella Chrenka, Health Partners
 
@@ -42,14 +27,9 @@ prevention.
 
 ### Title: Developing and Testing Messages to Improve Cancer Prevention Study Enrollment
 
-**Why this research is needed:** Connect researchers use digital communication, including emails or MyChart messages, to invite
-people to join this large health study, but it is unclear whether changing how these messages are
-written improves participation.\
-**Purpose of this study:** People who receive care or health insurance from two of the Connect health systems will be
-randomly sent one of six invitation messages highlighting different reasons to join Connect, such as
-helping others or advancing research. Enrollment rates will be compared.\
-**Why this matters:** We will explore how message wording impacts participation. This will be used to improve our digital
-communication inviting people to join Connect. 
+**Why this research is needed:** Connect researchers use digital communication, including emails or MyChart messages, to invite people to join this large health study, but it is unclear whether changing how these messages are written improves participation.\
+**Purpose of this study:** People who receive care or health insurance from two of the Connect health systems will be randomly sent one of six invitation messages highlighting different reasons to join Connect, such as helping others or advancing research. Enrollment rates will be compared.\
+**Why this matters:** We will explore how message wording impacts participation. This will be used to improve our digital communication inviting people to join Connect. 
 
 **Lead Investigator(s):** Maren Henderson, Health Partners
 
@@ -73,17 +53,19 @@ communication inviting people to join Connect.
 
 **Lead Investigator(s):** Larissa White, Kaiser Permanente Colorado
 
-**Approval Date:** 12/05/2025
+**Approval Date:** December 05, 2025
 
 ***
 
-### Title: Boosting Male Participation: Exploring Motivation and Strategies for Participation in Research
+### Title: Increasing Male Participation in Health Research
 
-**Lay Summary:** We conducted interviews to better understand how to increase male participation in observational studies, focusing on the Connect for Cancer Prevention Study. We explored attitudes toward research, preferences for learning about new study opportunities, and strategies for engaging men in research. The analysis will identify key themes and inform recommendations for improving male engagement in research.
+**Why this research is needed:** Health studies need men to take part so researchers can learn about their health over time. Yet many studies struggle to get men to join and stay involved. Researchers need to better understand what helps men take part and what gets in their way. \
+**Purpose of this Study:** This study aims to find ways to help more men join and stay in the Connect for Cancer Prevention Study. Researchers want to learn why men choose to take part, what helps them stay involved, and what could make participating in a study like Connect more appealing. \
+**Why this matters:** The findings could help Connect make it easier for men to join and stay in the study. More men taking part could help researchers better understand the causes of cancer and how to prevent it for this population. 
 
 **Lead Investigator(s):** Roxan Andre, Kaiser Permanente Georgia
 
-**Approval Date:** 10/21/2025
+**Approval Date:** October 21, 2025
 
 ***
 
@@ -93,59 +75,90 @@ communication inviting people to join Connect.
 
 **Lead Investigator(s):** Dea Papajorgji-Taylor, Kaiser Permanente NW 
 
-**Approval Date:** 10/21/2025
+**Approval Date:** October 21, 2025
 
 ***
 
-### Title: “Anything to Help Find a Cure” or “It Doesn’t Seem Worth It”: Using Behavior Theory to understand motivation and barriers to observational cohort study participation
+### Title: Using Behavioral Science to Understand Research Participation
 
-**Lay Summary:** By systematically capturing and reflecting on how potential participants respond to our team’s Connect Study recruitment calls, we have an opportunity to better understand barriers and motivators to study participation. We documented comments made over the course of recruitment calls from both people who decided to and decided not to join Connect. We then analyzed these data to inform recruitment processes.
+** Why this research is needed:** Most health studies don't use behavioral science to guide how they invite people to join. But phone conversations between recruiters and potential participants can offer valuable clues about why people choose to join or decline a study. Looking closely at these conversations can help researchers understand what really drives people's decisions. \
+**Purpose of this Study:** Researchers will study more than 10,000 comments made by potential participants during recruitment phone calls between 2022 and 2024. Using a well-known behavioral science model, they will sort these comments into categories to better understand the specific reasons people chose to join the Connect Study or decided not to. \
+**Why this matters:** These findings will help researchers write more effective invitation and outreach materials for the Connect Study. Understanding what motivates people, such as a personal connection to cancer, can help ensure recruitment efforts speak to people's real concerns and interests. This work can also guide recruitment strategies for other research studies, helping make the process more efficient and fair for all communities. 
 
 **Lead Investigator(s):** Meghan JaKa, HealthPartners Institute
 
-**Approval Date:** 8/12/2025
+**Approval Date:** August 12, 2025
 
 ***
 
-### Title: Creating a Standardized EHR Analytics Data Source for the National Cancer Institute’s Connect for Cancer Prevention Study
+### Title: Organizing Health Record Data from Multiple Health Systems for the Connect for Cancer Prevention Study
 
-**Lay Summary:** Electronic health record (EHR) data contains valuable medical information that can advance cancer prevention research when combined with self-reported survey information. The Connect for Cancer Prevention study collects EHR data from healthcare sites nationwide in OMOP (Observational Medical Outcomes Partnership) format, but different sites use varying versions of the OMOP standard. 
-
-The Connect Coordinating Center developed cloud-based software that automatically validates, standardizes, and processes these different OMOP versions into a unified research database. This approach allows sites to contribute data in their existing OMOP format without requiring uniform standards. Our conference abstract and poster will demonstrate how this flexible framework enables scalable, large-scale multi-site medical research studies.
+**Why this research is needed:** Health records show a person’s medical care over time. They can add details to the answers people give in study surveys, but health systems may organize this information in different ways. This can make it hard for researchers to use records when they come from several different health systems.\
+**Purpose of this Study:** This project will explain how Connect puts health records from different health systems into the same format for research. It will also report how much information has been prepared. Public reports will include totals, not individual health records. \
+**Why this matters:** Connect created a way to put health records in the same format for research so that health systems do not have to change how they organize their records. This helps Connect researchers study what causes cancer and how to prevent it. Other large studies may also be able to use this approach. 
 
 **Lead Investigator(s):** Edward Frankenberger & Dr. Nicole Gerlanc, National Cancer Institute
 
-**Approval Date:** 7/14/2025
+**Approval Date:** July 14, 2025
 
 ***
 
-### Title: Understanding participation and potential bias in a large national cancer prevention cohort
+### Title: Understanding Who Joins a Cancer Prevention Study
 
-**Lay Summary:** The purpose of this study is to describe who participates in the Connect for Cancer Prevention Study. Using electronic health records, we examine patterns in consent, survey completion, record sharing and biospecimen donation in one Connect recruitment site over the first years of study recruitment.
+**Why this research is needed:** Connect is a large study that follows thousands of people over time to learn about cancer causes. To join, people are asked to answer health surveys, give blood or other samples, and allow access to their health records. Not everyone who is invited chooses to join, and the people who do join may be different from those who don't. This can affect how well the study represents the whole population. \
+**Purpose of this Study:** This project looks at how people move through the steps of joining Connect, from first hearing about it to completing enrollment. Researchers will compare the health and background information of people who joined with those who didn't, using one health care system's experience as an example. \
+**Why this matters:** Understanding who joins and who doesn't helps researchers spot possible gaps in who is represented in the study. This can guide better ways to invite and enroll a wide range of people in the future, making cancer prevention research more accurate and useful for everyone. 
 
 **Lead Investigator(s):** Dr. Jeanette Ziegenfuss, HealthPartners Institute 
 
-**Approval Date:** 4/23/2025
+**Approval Date:** April 23, 2025
 
 ***
 
 ### Title: The Role of Individual Research Participation in a Learning Health System
 
-**Lay Summary:** This study worked with stakeholders to start building a conceptual model for understanding how research participation affects patients and health systems. Using two types of survey data—from research participants and health plan members—we tested the model’s usefulness. This early work lays the foundation for measuring individual and organizational impacts of participation.
+**Why this research is needed:** Research helps us learn how to prevent and treat disease. But we don't fully understand how the act of joining a study affects the people who take part, or how it affects the health care organizations that support the research. Learning more about this can help make research participation better for everyone involved. /
+**Purpose of this Study:** This project looks at survey information from two groups: people who joined the Connect for Cancer Prevention Study, and health plan members who gave feedback through a separate survey. Researchers will use this information to better understand what participants gain from being part of research. /
+**Why this matters:** Understanding the value of research participation, both for individuals and for health care systems, can help researchers build better recruitment materials and stronger studies in the future. This can also help health systems continue supporting research long term, which benefits patients and communities. 
 
 **Lead Investigator(s):** Dr. Jeanette Ziegenfuss, HealthPartners Institute 
 
-**Approval Date:** 3/13/2025  
+**Approval Date:** March 13, 2025  
 
 ***
 
-### Title: The Connect for Cancer Prevention Study Biospecimen Appointment Self-scheduling - REDCap External Module – Poster Presentation REDCap Con 2024
+### Title: How People Heard About the Connect Study
 
-**Lay Summary:** The REDCap External Module (EM) developed for the Connect for Cancer Prevention Study, sponsored by the National Cancer Institute, streamlines self-scheduling of research lab appointments. Developed and integrated at HealthPartners, one of the study sites, it allows participants to self-schedule, cancel, and reschedule appointments via a mobile-responsive interface. From January to June 2024, 55% of completed appointments were scheduled through the module, enhancing user experience, and reducing scheduling calls to the study team by 41%. The module’s design supports efficient operations and can be repurposed at other Connect sites and for other studies, saving effort and resources.
+**Why this research is needed:** The Connect study wants to include people from many different backgrounds. Researchers use different ways to spread the word about the study, like brochures, word of mouth, emails, and social media. But we don't know much about which methods work best for reaching different groups of people. /
+**Purpose of this Study:** When people sign up for Connect, they are asked how they heard about the study. This project will look at those answers to see which methods, traditional or digital, were most common among people of different ages, races, income levels, education levels, and other backgrounds. /
+**Why this matters:** Understanding which outreach methods work best for different groups can help Connect design better recruitment campaigns in the future. This can help the study reach and include more people from all kinds of backgrounds, making the research stronger and more useful for everyone. 
+
+**Lead Investigator(s):** Aleah Thomas, National Cancer Institute 
+
+**Approval Date:** March 07, 2024
+
+***
+
+### Title: Making it Easier to Schedule Study Appointments Online
+
+**Why this research is needed:** Connect participants need to schedule lab appointments to give blood, urine, and saliva samples. Before this tool was created, staff had to help schedule most appointments over the phone, which took a lot of time for both participants and staff. \
+**Purpose of this Study:** This project looked at a new online tool that lets participants schedule, reschedule, or cancel their own lab appointments from a phone or computer. Researchers reviewed how many participants used the tool and whether it reduced the number of scheduling calls to study staff. \
+**Why this matters:** Making it easier for people to schedule appointments can improve their experience in the study and reduce work for staff. Early results showed that many participants used the online tool, and scheduling calls to staff dropped significantly. This suggests the tool could be used at other Connect locations and in other research studies to save time and resources. 
 
 **Lead Investigator(s):** Vijayakumar Thirumalai, HealthPartners Institute
 
-**Approval Date:** 12/16/2024
+**Approval Date:** December 16, 2024
+
+
+### Title: Creating a Better Way to Ask About Cannabis Use
+
+**Why this research is needed:** Cannabis, also called marijuana, is now legal in many states for medical or general use. But scientists still know very little about how using it might affect a person's risk of cancer or other health problems. One reason is that there hasn't been a good way to ask people about their cannabis use over their lifetime in large health studies. \
+**Purpose of this Study:** This project describes how Connect created a new survey to ask participants about their lifetime cannabis use. The survey was carefully reviewed and tested with groups of people before being added to the study's main questionnaire in 2022. \
+**Why this matters:** Having a clear, tested way to ask about cannabis use will help researchers study whether it is linked to cancer or other diseases. This survey is now available for other researchers to use in their own studies, helping to advance cannabis health research more broadly. 
+
+**Lead Investigator(s):** Julie Cusack, USC & Sadhana Rashma, Harvard
+
+**Approval Date:** December 16, 2024
 
 ***
 
@@ -217,3 +230,16 @@ starting in 2022 and is available for others to use. Assessing cannabis use in e
 **Lead Investigator(s):** Dr. Nicolas Wentzensen, National Cancer Institute
 
 **Approval Date:** 6/12/2023
+
+***
+
+### Title: The Connect for Cancer Prevention Study: Scientific rationale, study design, and future opportunities 
+
+**Why this research is needed:** Cancer remains a leading cause of death in the US, and many risk factors—like diet, environmental exposures, and newer concerns such as e-cigarette and marijuana use—aren't fully understood. Early detection tools exist for only a few cancers, and about half of cases are found at advanced stages. A large, long-term study of healthy adults is needed to better understand cancer risk and improve early detection. \
+**Purpose of this Study:** This study will establish a long-term research resource by enrolling adults aged 30–70 with no prior cancer diagnosis and following them for at least 20 years. Participant data—including surveys, biological samples, medical record access, and wearable device data—will be collected continuously, both before and after any cancer diagnosis. This longitudinal design will enable researchers to link exposures and biological changes over time to the development of cancer. \
+**Why this matters:** Findings from this study will help shape future efforts to prevent, detect, and treat cancer more effectively. By following a large, diverse group over decades, the study will create a resource supporting wide-ranging cancer research for years to come. Data and samples will also be shared with the broader scientific community to maximize their impact. 
+
+**Lead Investigator(s):** Dr. Mia Gaudet, National Cancer Institute
+
+**Approval Date:** June 12, 2023
+
