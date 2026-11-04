@@ -2,7 +2,6 @@
 
 ### Title: Recall of Study Materials at Phone Outreach
 
-**Lay Summary:** \
 **Why this research is needed:** Studies often send information by mail or email before
 calling people about joining. Justification of this method assumes that mailings and emails
 are received and the information retained. This may not be the true, and knowing more
@@ -23,7 +22,6 @@ more efficiently.
 
 ### Title: Finding Better Ways to Invite People to Join Connect
 
-**Lay Summary:** \
 **Why this research is needed:** The Connect for Cancer Prevention Study needs many
 volunteers to help researchers learn what causes cancer and how to prevent it. People may
 respond differently when they are invited by mail, email, or phone. We need to know which
@@ -44,7 +42,6 @@ prevention.
 
 ### Title: Developing and Testing Messages to Improve Cancer Prevention Study Enrollment
 
-**Lay Summary:** \
 **Why this research is needed:** Connect researchers use digital communication, including emails or MyChart messages, to invite
 people to join this large health study, but it is unclear whether changing how these messages are
 written improves participation.\
