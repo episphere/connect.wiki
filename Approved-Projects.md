@@ -1,5 +1,65 @@
 ### Below is a list of projects related to the Connect for Cancer Prevention Study.  Currently only projects internal to the Connect Study Team are approved.
 
+### Title: Recall of Study Materials at Phone Outreach
+
+**Lay Summary:** 
+**Why this research is needed:** Studies often send information by mail or email before
+calling people about joining. Justification of this method assumes that mailings and emails
+are received and the information retained. This may not be the true, and knowing more
+could help study teams use their time and money better.
+**Purpose of this Study:** To see whether people who remember the mailed or emailed
+information are more likely to agree to join the Connect for Cancer Prevention Study. We will
+also look at whether the type of outreach (mail, email, or both) changes how likely people
+are to remember it.
+**Why this matters:** If remembering the first outreach leads to better results, and we learn
+which kind of outreach helps people remember, study teams can reach and recruit people
+more efficiently.
+
+**Lead Investigator(s):** Rachael Rivard, Health Partners
+
+**Approval Date:** October 20, 2026
+
+***
+
+### Title: Finding Better Ways to Invite People to Join Connect
+
+**Lay Summary:** 
+**Why this research is needed:** The Connect for Cancer Prevention Study needs many
+volunteers to help researchers learn what causes cancer and how to prevent it. People may
+respond differently when they are invited by mail, email, or phone. We need to know which
+approaches encourage more people to join while making good use of study funds.
+**Purpose of this Study:** This study will compare different orders of mail, email, and phone
+invitations at one recruitment site. The goal is to learn which approaches are most helpful
+for inviting people to join Connect.
+**Why this matters:** The results may help Connect and other large studies reach volunteers
+more effectively and use research funds wisely. Stronger recruitment can help researchers
+build the large, diverse study groups needed to better understand cancer and improve
+prevention.
+
+**Lead Investigator(s):** Ella Chrenka, Health Partners
+
+**Approval Date:** September 15, 2026
+
+***
+
+### Title: Developing and Testing Messages to Improve Cancer Prevention Study Enrollment
+
+**Lay Summary:** 
+**Why this research is needed:** Connect researchers use digital communication, including emails or MyChart messages, to invite
+people to join this large health study, but it is unclear whether changing how these messages are
+written improves participation.
+**Purpose of this study:** People who receive care or health insurance from two of the Connect health systems will be
+randomly sent one of six invitation messages highlighting different reasons to join Connect, such as
+helping others or advancing research. Enrollment rates will be compared.
+**Why this matters:** We will explore how message wording impacts participation. This will be used to improve our digital
+communication inviting people to join Connect. 
+
+**Lead Investigator(s):** Maren Henderson, Health Partners
+
+**Approval Date:** July 26, 2026
+
+***
+
 ### Title: Characterizing Genetic Data in the Connect for Cancer Prevention Study 
 
 **Lay Summary:** This project establishes the foundation for genetic research within the Connect Study by detailing how biological samples are processed into high-quality genetic data. We will document the rigorous steps used to clean and verify the genetic information, ensuring its accuracy for the scientific community. By mapping the genetic backgrounds of participants, we demonstrate that the study represents a wide range of global ancestries, which is essential for making health discoveries that apply to everyone. Finally, we will validate this resource by replicating established genetic findings and risk models. The foundational work of this project will ensure that the genetic data collected from Connect participants can be used by researchers to better understand cancer risk.
