@@ -59,8 +59,8 @@ could help study teams use their time and money better.\
 
 ### Title: Increasing Male Participation in Health Research
 
-**Why this research is needed:** Health studies need men to take part so researchers can learn about their health over time. Yet many studies struggle to get men to join and stay involved. Researchers need to better understand what helps men take part and what gets in their way. \
-**Purpose of this Study:** This study aims to find ways to help more men join and stay in the Connect for Cancer Prevention Study. Researchers want to learn why men choose to take part, what helps them stay involved, and what could make participating in a study like Connect more appealing. \
+**Why this research is needed:** Health studies need men to take part so researchers can learn about their health over time. Yet many studies struggle to get men to join and stay involved. Researchers need to better understand what helps men take part and what gets in their way.\
+**Purpose of this Study:** This study aims to find ways to help more men join and stay in the Connect for Cancer Prevention Study. Researchers want to learn why men choose to take part, what helps them stay involved, and what could make participating in a study like Connect more appealing.\
 **Why this matters:** The findings could help Connect make it easier for men to join and stay in the study. More men taking part could help researchers better understand the causes of cancer and how to prevent it for this population. 
 
 **Lead Investigator(s):** Roxan Andre, Kaiser Permanente Georgia
@@ -81,8 +81,8 @@ could help study teams use their time and money better.\
 
 ### Title: Using Behavioral Science to Understand Research Participation
 
-** Why this research is needed:** Most health studies don't use behavioral science to guide how they invite people to join. But phone conversations between recruiters and potential participants can offer valuable clues about why people choose to join or decline a study. Looking closely at these conversations can help researchers understand what really drives people's decisions. \
-**Purpose of this Study:** Researchers will study more than 10,000 comments made by potential participants during recruitment phone calls between 2022 and 2024. Using a well-known behavioral science model, they will sort these comments into categories to better understand the specific reasons people chose to join the Connect Study or decided not to. \
+**Why this research is needed:** Most health studies don't use behavioral science to guide how they invite people to join. But phone conversations between recruiters and potential participants can offer valuable clues about why people choose to join or decline a study. Looking closely at these conversations can help researchers understand what really drives people's decisions.\
+**Purpose of this Study:** Researchers will study more than 10,000 comments made by potential participants during recruitment phone calls between 2022 and 2024. Using a well-known behavioral science model, they will sort these comments into categories to better understand the specific reasons people chose to join the Connect Study or decided not to.\
 **Why this matters:** These findings will help researchers write more effective invitation and outreach materials for the Connect Study. Understanding what motivates people, such as a personal connection to cancer, can help ensure recruitment efforts speak to people's real concerns and interests. This work can also guide recruitment strategies for other research studies, helping make the process more efficient and fair for all communities. 
 
 **Lead Investigator(s):** Meghan JaKa, HealthPartners Institute
@@ -105,8 +105,8 @@ could help study teams use their time and money better.\
 
 ### Title: Understanding Who Joins a Cancer Prevention Study
 
-**Why this research is needed:** Connect is a large study that follows thousands of people over time to learn about cancer causes. To join, people are asked to answer health surveys, give blood or other samples, and allow access to their health records. Not everyone who is invited chooses to join, and the people who do join may be different from those who don't. This can affect how well the study represents the whole population. \
-**Purpose of this Study:** This project looks at how people move through the steps of joining Connect, from first hearing about it to completing enrollment. Researchers will compare the health and background information of people who joined with those who didn't, using one health care system's experience as an example. \
+**Why this research is needed:** Connect is a large study that follows thousands of people over time to learn about cancer causes. To join, people are asked to answer health surveys, give blood or other samples, and allow access to their health records. Not everyone who is invited chooses to join, and the people who do join may be different from those who don't. This can affect how well the study represents the whole population.\
+**Purpose of this Study:** This project looks at how people move through the steps of joining Connect, from first hearing about it to completing enrollment. Researchers will compare the health and background information of people who joined with those who didn't, using one health care system's experience as an example.\
 **Why this matters:** Understanding who joins and who doesn't helps researchers spot possible gaps in who is represented in the study. This can guide better ways to invite and enroll a wide range of people in the future, making cancer prevention research more accurate and useful for everyone. 
 
 **Lead Investigator(s):** Dr. Jeanette Ziegenfuss, HealthPartners Institute 
@@ -117,8 +117,8 @@ could help study teams use their time and money better.\
 
 ### Title: The Role of Individual Research Participation in a Learning Health System
 
-**Why this research is needed:** Research helps us learn how to prevent and treat disease. But we don't fully understand how the act of joining a study affects the people who take part, or how it affects the health care organizations that support the research. Learning more about this can help make research participation better for everyone involved. /
-**Purpose of this Study:** This project looks at survey information from two groups: people who joined the Connect for Cancer Prevention Study, and health plan members who gave feedback through a separate survey. Researchers will use this information to better understand what participants gain from being part of research. /
+**Why this research is needed:** Research helps us learn how to prevent and treat disease. But we don't fully understand how the act of joining a study affects the people who take part, or how it affects the health care organizations that support the research. Learning more about this can help make research participation better for everyone involved.\
+**Purpose of this Study:** This project looks at survey information from two groups: people who joined the Connect for Cancer Prevention Study, and health plan members who gave feedback through a separate survey. Researchers will use this information to better understand what participants gain from being part of research.\
 **Why this matters:** Understanding the value of research participation, both for individuals and for health care systems, can help researchers build better recruitment materials and stronger studies in the future. This can also help health systems continue supporting research long term, which benefits patients and communities. 
 
 **Lead Investigator(s):** Dr. Jeanette Ziegenfuss, HealthPartners Institute 
@@ -129,8 +129,8 @@ could help study teams use their time and money better.\
 
 ### Title: How People Heard About the Connect Study
 
-**Why this research is needed:** The Connect study wants to include people from many different backgrounds. Researchers use different ways to spread the word about the study, like brochures, word of mouth, emails, and social media. But we don't know much about which methods work best for reaching different groups of people. /
-**Purpose of this Study:** When people sign up for Connect, they are asked how they heard about the study. This project will look at those answers to see which methods, traditional or digital, were most common among people of different ages, races, income levels, education levels, and other backgrounds. /
+**Why this research is needed:** The Connect study wants to include people from many different backgrounds. Researchers use different ways to spread the word about the study, like brochures, word of mouth, emails, and social media. But we don't know much about which methods work best for reaching different groups of people.\
+**Purpose of this Study:** When people sign up for Connect, they are asked how they heard about the study. This project will look at those answers to see which methods, traditional or digital, were most common among people of different ages, races, income levels, education levels, and other backgrounds.\
 **Why this matters:** Understanding which outreach methods work best for different groups can help Connect design better recruitment campaigns in the future. This can help the study reach and include more people from all kinds of backgrounds, making the research stronger and more useful for everyone. 
 
 **Lead Investigator(s):** Aleah Thomas, National Cancer Institute 
@@ -141,8 +141,8 @@ could help study teams use their time and money better.\
 
 ### Title: Making it Easier to Schedule Study Appointments Online
 
-**Why this research is needed:** Connect participants need to schedule lab appointments to give blood, urine, and saliva samples. Before this tool was created, staff had to help schedule most appointments over the phone, which took a lot of time for both participants and staff. \
-**Purpose of this Study:** This project looked at a new online tool that lets participants schedule, reschedule, or cancel their own lab appointments from a phone or computer. Researchers reviewed how many participants used the tool and whether it reduced the number of scheduling calls to study staff. \
+**Why this research is needed:** Connect participants need to schedule lab appointments to give blood, urine, and saliva samples. Before this tool was created, staff had to help schedule most appointments over the phone, which took a lot of time for both participants and staff.\
+**Purpose of this Study:** This project looked at a new online tool that lets participants schedule, reschedule, or cancel their own lab appointments from a phone or computer. Researchers reviewed how many participants used the tool and whether it reduced the number of scheduling calls to study staff.\
 **Why this matters:** Making it easier for people to schedule appointments can improve their experience in the study and reduce work for staff. Early results showed that many participants used the online tool, and scheduling calls to staff dropped significantly. This suggests the tool could be used at other Connect locations and in other research studies to save time and resources. 
 
 **Lead Investigator(s):** Vijayakumar Thirumalai, HealthPartners Institute
@@ -152,8 +152,8 @@ could help study teams use their time and money better.\
 
 ### Title: Creating a Better Way to Ask About Cannabis Use
 
-**Why this research is needed:** Cannabis, also called marijuana, is now legal in many states for medical or general use. But scientists still know very little about how using it might affect a person's risk of cancer or other health problems. One reason is that there hasn't been a good way to ask people about their cannabis use over their lifetime in large health studies. \
-**Purpose of this Study:** This project describes how Connect created a new survey to ask participants about their lifetime cannabis use. The survey was carefully reviewed and tested with groups of people before being added to the study's main questionnaire in 2022. \
+**Why this research is needed:** Cannabis, also called marijuana, is now legal in many states for medical or general use. But scientists still know very little about how using it might affect a person's risk of cancer or other health problems. One reason is that there hasn't been a good way to ask people about their cannabis use over their lifetime in large health studies.\
+**Purpose of this Study:** This project describes how Connect created a new survey to ask participants about their lifetime cannabis use. The survey was carefully reviewed and tested with groups of people before being added to the study's main questionnaire in 2022.\
 **Why this matters:** Having a clear, tested way to ask about cannabis use will help researchers study whether it is linked to cancer or other diseases. This survey is now available for other researchers to use in their own studies, helping to advance cannabis health research more broadly. 
 
 **Lead Investigator(s):** Julie Cusack, USC & Sadhana Rashma, Harvard
