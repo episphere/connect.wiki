@@ -3,15 +3,15 @@
 ### Title: Recall of Study Materials at Phone Outreach
 
 **Lay Summary:** \
-*Why this research is needed:* Studies often send information by mail or email before
+**Why this research is needed:** Studies often send information by mail or email before
 calling people about joining. Justification of this method assumes that mailings and emails
 are received and the information retained. This may not be the true, and knowing more
 could help study teams use their time and money better.\
-*Purpose of this Study:* To see whether people who remember the mailed or emailed
+**Purpose of this Study:** To see whether people who remember the mailed or emailed
 information are more likely to agree to join the Connect for Cancer Prevention Study. We will
 also look at whether the type of outreach (mail, email, or both) changes how likely people
 are to remember it.\
-*Why this matters:* If remembering the first outreach leads to better results, and we learn
+**Why this matters:** If remembering the first outreach leads to better results, and we learn
 which kind of outreach helps people remember, study teams can reach and recruit people
 more efficiently.
 
@@ -24,14 +24,14 @@ more efficiently.
 ### Title: Finding Better Ways to Invite People to Join Connect
 
 **Lay Summary:** \
-*Why this research is needed:* The Connect for Cancer Prevention Study needs many
+**Why this research is needed:** The Connect for Cancer Prevention Study needs many
 volunteers to help researchers learn what causes cancer and how to prevent it. People may
 respond differently when they are invited by mail, email, or phone. We need to know which
 approaches encourage more people to join while making good use of study funds.\
-*Purpose of this Study:* This study will compare different orders of mail, email, and phone
+**Purpose of this Study:** This study will compare different orders of mail, email, and phone
 invitations at one recruitment site. The goal is to learn which approaches are most helpful
 for inviting people to join Connect.\
-*Why this matters:* The results may help Connect and other large studies reach volunteers
+**Why this matters:** The results may help Connect and other large studies reach volunteers
 more effectively and use research funds wisely. Stronger recruitment can help researchers
 build the large, diverse study groups needed to better understand cancer and improve
 prevention.
@@ -45,13 +45,13 @@ prevention.
 ### Title: Developing and Testing Messages to Improve Cancer Prevention Study Enrollment
 
 **Lay Summary:** \
-*Why this research is needed:* Connect researchers use digital communication, including emails or MyChart messages, to invite
+**Why this research is needed:** Connect researchers use digital communication, including emails or MyChart messages, to invite
 people to join this large health study, but it is unclear whether changing how these messages are
 written improves participation.\
-*Purpose of this study:* People who receive care or health insurance from two of the Connect health systems will be
+**Purpose of this study:** People who receive care or health insurance from two of the Connect health systems will be
 randomly sent one of six invitation messages highlighting different reasons to join Connect, such as
 helping others or advancing research. Enrollment rates will be compared.\
-*Why this matters:* We will explore how message wording impacts participation. This will be used to improve our digital
+**Why this matters:** We will explore how message wording impacts participation. This will be used to improve our digital
 communication inviting people to join Connect. 
 
 **Lead Investigator(s):** Maren Henderson, Health Partners
