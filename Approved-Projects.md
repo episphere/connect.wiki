@@ -7,10 +7,12 @@
 calling people about joining. Justification of this method assumes that mailings and emails
 are received and the information retained. This may not be the true, and knowing more
 could help study teams use their time and money better.
+
 **Purpose of this Study:** To see whether people who remember the mailed or emailed
 information are more likely to agree to join the Connect for Cancer Prevention Study. We will
 also look at whether the type of outreach (mail, email, or both) changes how likely people
 are to remember it.
+
 **Why this matters:** If remembering the first outreach leads to better results, and we learn
 which kind of outreach helps people remember, study teams can reach and recruit people
 more efficiently.
