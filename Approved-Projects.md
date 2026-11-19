@@ -39,7 +39,9 @@ could help study teams use their time and money better.\
 
 ### Title: Characterizing Genetic Data in the Connect for Cancer Prevention Study 
 
-**Lay Summary:** This project establishes the foundation for genetic research within the Connect Study by detailing how biological samples are processed into high-quality genetic data. We will document the rigorous steps used to clean and verify the genetic information, ensuring its accuracy for the scientific community. By mapping the genetic backgrounds of participants, we demonstrate that the study represents a wide range of global ancestries, which is essential for making health discoveries that apply to everyone. Finally, we will validate this resource by replicating established genetic findings and risk models. The foundational work of this project will ensure that the genetic data collected from Connect participants can be used by researchers to better understand cancer risk.
+**Why this research is needed:** The Connect for Cancer Prevention Study collects genetic information from participants to help researchers learn more about cancer. Before this genetic information can be used in future studies, researchers need to check that it is accurate and reliable, and to look at the diversity of genetic backgrounds of people taking part in Connect.\
+**Purpose of this Study:** This study will check the quality of the genetic data collected from Connect participants. The research team will also look at the genetic backgrounds of participants to characterize existing diversity among people enrolled in Connect. To test that the data works as expected, researchers will compare Connect results for the genetics of two well-studied traits, height and body mass index, to findings from other large health studies. They will also test tools that estimate a person's chances of developing certain health conditions based on their genetics.\
+**Why this matters:** This research will help confirm that Connect's genetic data is trustworthy and useful. It will also create a guide that other researchers can use when studying this data in the future. By being thorough in describing Connect’s genetic data, this work supports fair and accurate cancer research that can benefit everyone. 
 
 **Lead Investigator(s):** Jayati Sharma, Mitchell Machiela, Phillip Kraft, National Cancer Institute
 
@@ -71,7 +73,9 @@ could help study teams use their time and money better.\
 
 ### Title: Boosting Male Participation: Exploring Motivation and Strategies for Participation in Research
 
-**Lay Summary:** Getting men to join long-term health studies is crucial for advancing medical research and improving public health. We conducted individual and group interviews to understand how to increase male participation in studies like the Connect for Cancer Prevention Study. Our goals were to learn what motivates men to join, develop better recruitment strategies, and find ways to keep current male participants engaged over time. We interviewed male Kaiser Permanente Northwest members—both study participants enrolled in the Connect study and those eligible to join.
+**Why this research is needed:** Men are often underrepresented in health research studies, including studies focused on preventing disease. When fewer men take part, it becomes harder for researchers to understand how findings apply to everyone. Learning why men choose to join or avoid studies can help make research more balanced and useful for all.\
+**Purpose of this Study:** Researchers will conduct focus groups and individual interviews with men who receive care at Kaiser Permanente Northwest, including Connect Study participants and eligible men who have not enrolled. The interviews will explore what motivates men to participate in research, what helps them stay involved, and what changes could make joining feel easier and more appealing.\
+**Why this matters:** What researchers learn can help create better strategies for inviting men to join studies like Connect and encourage them to stay involved. Findings could lead to more balanced research overall and may also improve how men are engaged in preventive health care and health screening programs in the future.
 
 **Lead Investigator(s):** Dea Papajorgji-Taylor, Kaiser Permanente NW 
 
@@ -184,7 +188,10 @@ could help study teams use their time and money better.\
 
 ### Title: Initial study invitation letter experiment based on COM-B (Letter experiment)  
 
-**Lay Summary:** This study tested different messages in invitation letters to see which ones encourage more people to join the Connect for Cancer Prevention Study. Using ideas from behavior change theory, five message versions were compared across several sites. The goal was to learn which messages work best overall and for different groups of people.
+**Why this research is needed:** The Connect for Cancer Prevention Study aims to enroll a large number of participants. To do this well, researchers need to find the best ways to invite people to join the study. Small changes in the wording of an invitation letter might make people more or less likely to sign up for the study.\
+**Purpose of this Study:** This study will test five different versions of an invitation letter sent to people invited to join Connect. Each version highlights a different reason to join, such as receiving payment, honoring loved ones affected by cancer, joining a community effort, or knowing that study tasks are easy to complete. Researchers will compare how many people who received each version
+of the letter went on to sign up, create an account, and complete study steps like giving samples or filling out surveys.\
+**Why this matters:** Finding the most effective invitation messages can help more people join the study, especially people from different backgrounds. This will help build a larger, more representative group of participants, which makes the research stronger. It also gives researchers a model for testing other recruitment messages in the future.\
 
 **Lead Investigator(s):** Dr. Jeanette Ziegenfuss, HealthPartners Institute
 
