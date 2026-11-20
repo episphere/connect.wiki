@@ -37,6 +37,18 @@ could help study teams use their time and money better.\
 
 ***
 
+### Title: Studying How Blood Handling Affects Cancer Marker Tests
+
+**Why this research is needed:** Scientists have found proteins in blood that can help detect lung cancer earlier or identify people at high risk. But how blood samples are collected, processed and stored may affect how these proteins are measured. Right now, researchers don't have enough information to understand how much these differences influence the results.\
+**Purpose of this Study:** This study will use blood samples from the Connect Pilot Study, which were collected and processed in different ways. Researchers will measure 21 proteins linked to lung cancer risk and early detection to understand how factors such as processing time and sample type (plasma or serum) affect the results.\
+**Why this matters:** Before these blood tests can be used more widely in research or healthcare, scientists need to know whether handling differences could affect the protein measurements. This research will help create clearer guidelines for collecting and processing blood samples, making the results more reliable and easier to compare across studies.
+
+**Lead Investigator(s):** Rayjean Hung, Lunenfeld-Tanenbaum Research Institute
+
+**Approval Date:** June 17,2026
+
+***
+
 ### Title: Characterizing Genetic Data in the Connect for Cancer Prevention Study 
 
 **Why this research is needed:** The Connect for Cancer Prevention Study collects genetic information from participants to help researchers learn more about cancer. Before this genetic information can be used in future studies, researchers need to check that it is accurate and reliable, and to look at the diversity of genetic backgrounds of people taking part in Connect.\
