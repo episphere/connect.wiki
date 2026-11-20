@@ -45,7 +45,7 @@ could help study teams use their time and money better.\
 
 **Lead Investigator(s):** Rayjean Hung, Lunenfeld-Tanenbaum Research Institute
 
-**Approval Date:** June 17,2026
+**Approval Date:** June 17, 2026
 
 ***
 
