@@ -66,7 +66,7 @@ could help study teams use their time and money better.\
 **Why this research is needed:** Studies that include many different kinds of people are the most useful. But not everyone responds the same way to being invited to join a study. Some outreach methods may work better for some groups than others. Learning what works best can help researchers reach more people, especially those who are often left out of research.\
 **Purpose of this Study:** This study looks at four ways of inviting people to join the Connect for Cancer Prevention Study at four Kaiser Permanente health systems: Colorado, Georgia, Hawaii, and Northwest. These methods include text messages, emails, and mailed letters; phone calls; in-person invitations at clinics; and messages sent through an online patient portal. Researchers will compare how well each method
 works at getting people to join the study.\
-**Why this matters:** Finding better ways to invite people to join research can help studies include a broad mix of the population. This can lead to results that benefit everyone, including groups who have been underrepresented in research in the past.\
+**Why this matters:** Finding better ways to invite people to join research can help studies include a broad mix of the population. This can lead to results that benefit everyone, including groups who have been underrepresented in research in the past.
 
 **Lead Investigator(s):** Larissa White, Kaiser Permanente Colorado
 
