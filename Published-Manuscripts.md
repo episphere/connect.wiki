@@ -58,3 +58,13 @@ Papajorgji-Taylor D, Muessig K, Francisco M, Schmidt M
 (2026) The Permanente Journal
 
 Original Proposal: [2025-008Qa](https://nih.app.box.com/file/2021732510398?s=hhi9y04e894fscdb4a8fbgzynyk0raew)
+
+***
+
+### ['Anything to Help Find a Cure' or 'It Doesn't Seem Worth It': an observational qualitative analysis using behaviour theory to understand motivation and barriers to observational cohort study participation ](https://pubmed.ncbi.nlm.nih.gov/42901560/)
+
+JaKa M, Henderson M, Fidler S, Gaudet M, Ziegenfuss J
+
+(2026) BMJ Journals
+
+Original Proposal: [2025-005Q](https://nih.app.box.com/file/1951914981022?s=yh55qb682d90g7lwrjxoikvzff9jwm7j)
