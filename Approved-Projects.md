@@ -1,6 +1,6 @@
 ### Below is a list of projects related to the Connect for Cancer Prevention Study.  Currently only projects internal to the Connect Study Team are approved.
 
-### Recall of Study Materials at Phone Outreach
+### Outreach mode, recall and consent: does recall matter?
 
 **Why this research is needed:** Studies often send information by mail or email before calling people about joining. Justification of this method assumes that mailings and emails are received and the information retained. This may not be the true, and knowing more
 could help study teams use their time and money better.\
@@ -9,17 +9,21 @@ could help study teams use their time and money better.\
 
 **Lead Investigator(s):** Rachael Rivard, Health Partners
 
+**Project ID:** 2026-007
+
 **Approval Date:** October 20, 2026
 
 ***
 
-### Finding Better Ways to Invite People to Join Connect
+### A randomized experiment: Mode of outreach and participation in observational cohorts
 
 **Why this research is needed:** The Connect for Cancer Prevention Study needs many volunteers to help researchers learn what causes cancer and how to prevent it. People may respond differently when they are invited by mail, email, or phone. We need to know which approaches encourage more people to join while making good use of study funds.\
 **Purpose of this Study:** This study will compare different orders of mail, email, and phone invitations at one recruitment site. The goal is to learn which approaches are most helpful for inviting people to join Connect.\
 **Why this matters:** The results may help Connect and other large studies reach volunteers more effectively and use research funds wisely. Stronger recruitment can help researchers build the large, diverse study groups needed to better understand cancer and improve prevention.
 
 **Lead Investigator(s):** Ella Chrenka, Health Partners
+
+**Project ID:** 2026-008
 
 **Approval Date:** September 15, 2026
 
