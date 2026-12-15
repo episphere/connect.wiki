@@ -35,7 +35,7 @@ could help study teams use their time and money better.\
 **Purpose of this study:** People who receive care or health insurance from two of the Connect health systems will be randomly sent one of six invitation messages highlighting different reasons to join Connect, such as helping others or advancing research. Enrollment rates will be compared.\
 **Why this matters:** We will explore how message wording impacts participation. This will be used to improve our digital communication inviting people to join Connect. 
 
-**Lead Investigator(s):** Maren Henderson, Health Partners
+**Lead Investigator(s):** Dr. Maren Henderson, Health Partners
 
 **Project ID:** 2026-006
 
@@ -49,7 +49,7 @@ could help study teams use their time and money better.\
 **Purpose of this Study:** This study will use blood samples from the Connect Pilot Study, which were collected and processed in different ways. Researchers will measure 21 proteins linked to lung cancer risk and early detection to understand how factors such as processing time and sample type (plasma or serum) affect the results.\
 **Why this matters:** Before these blood tests can be used more widely in research or healthcare, scientists need to know whether handling differences could affect the protein measurements. This research will help create clearer guidelines for collecting and processing blood samples, making the results more reliable and easier to compare across studies.
 
-**Lead Investigator(s):** Rayjean Hung, Lunenfeld-Tanenbaum Research Institute
+**Lead Investigator(s):** Dr. Rayjean Hung, Lunenfeld-Tanenbaum Research Institute
 
 **Project ID:** 2026-002
 
@@ -63,7 +63,7 @@ could help study teams use their time and money better.\
 **Purpose of this Study:** This study will check the quality of the genetic data collected from Connect participants. The research team will also look at the genetic backgrounds of participants to characterize existing diversity among people enrolled in Connect. To test that the data works as expected, researchers will compare Connect results for the genetics of two well-studied traits, height and body mass index, to findings from other large health studies. They will also test tools that estimate a person's chances of developing certain health conditions based on their genetics.\
 **Why this matters:** This research will help confirm that Connect's genetic data is trustworthy and useful. It will also create a guide that other researchers can use when studying this data in the future. By being thorough in describing Connect’s genetic data, this work supports fair and accurate cancer research that can benefit everyone. 
 
-**Lead Investigator(s):** Jayati Sharma, Mitchell Machiela, Phillip Kraft, National Cancer Institute
+**Lead Investigator(s):** Dr. Jayati Sharma, Dr. Mitchell Machiela, Dr. Pete Kraft, National Cancer Institute
 
 **Project ID:** 2026-001
 
@@ -78,11 +78,25 @@ could help study teams use their time and money better.\
 works at getting people to join the study.\
 **Why this matters:** Finding better ways to invite people to join research can help studies include a broad mix of the population. This can lead to results that benefit everyone, including groups who have been underrepresented in research in the past.
 
-**Lead Investigator(s):** Larissa White, Kaiser Permanente Colorado
+**Lead Investigator(s):** Dr. Larissa White, Kaiser Permanente Colorado
 
 **Project ID:** 2023-004
 
 **Approval Date:** December 05, 2025
+
+***
+
+### Exploring barriers to participation in cancer-related observational research
+
+**Why this research is needed:** For the Connect Study to succeed, people need to trust and understand what it means to take part in research. Learning how the public views this type of study can help researchers build that trust and encourage more people to join.\
+**Purpose of this Study:** Researchers will talk with people who joined the Connect Study to learn what makes people hesitant to participate in cancer research. They will also ask about what would help people feel more comfortable and engaged. The team will pay special attention to including Latino participants, so their perspectives are represented.\
+**Why this matters:** What researchers learn from these conversations will help improve how future participants are invited to join and encouraged to stay involved in research studies like Connect. This can lead to better cancer prevention efforts that reach more communities, including those that have been underrepresented in research in the past.
+
+**Lead Investigator(s):** Dr. Jonine Figueroa & Dr. Katherine Sanchez
+
+**Project ID:** 2025-009Q
+
+**Approval Date:**
 
 ***
 
@@ -120,7 +134,7 @@ works at getting people to join the study.\
 **Purpose of this Study:** Researchers will study more than 10,000 comments made by potential participants during recruitment phone calls between 2022 and 2024. Using a well-known behavioral science model, they will sort these comments into categories to better understand the specific reasons people chose to join the Connect Study or decided not to.\
 **Why this matters:** These findings will help researchers write more effective invitation and outreach materials for the Connect Study. Understanding what motivates people, such as a personal connection to cancer, can help ensure recruitment efforts speak to people's real concerns and interests. This work can also guide recruitment strategies for other research studies, helping make the process more efficient and fair for all communities. 
 
-**Lead Investigator(s):** Meghan JaKa, HealthPartners Institute
+**Lead Investigator(s):** Dr. Meghan JaKa, HealthPartners Institute
 
 **Project ID:** 2025-005Q
 
@@ -190,7 +204,7 @@ works at getting people to join the study.\
 **Purpose of this Study:** This project looked at a new online tool that lets participants schedule, reschedule, or cancel their own lab appointments from a phone or computer. Researchers reviewed how many participants used the tool and whether it reduced the number of scheduling calls to study staff.\
 **Why this matters:** Making it easier for people to schedule appointments can improve their experience in the study and reduce work for staff. Early results showed that many participants used the online tool, and scheduling calls to staff dropped significantly. This suggests the tool could be used at other Connect locations and in other research studies to save time and resources. 
 
-**Lead Investigator(s):** Vijayakumar Thirumalai, HealthPartners Institute
+**Lead Investigator(s):**cVijayakumar Thirumalai, HealthPartners Institute
 
 **Project ID:** 2024-007
 
@@ -306,7 +320,8 @@ starting in 2022 and is available for others to use. Assessing cannabis use in e
 **Why this matters:** Findings from this study will help shape future efforts to prevent, detect, and treat cancer more effectively. By following a large, diverse group over decades, the study will create a resource supporting wide-ranging cancer research for years to come. Data and samples will also be shared with the broader scientific community to maximize their impact. 
 
 **Lead Investigator(s):** Dr. Mia Gaudet, National Cancer Institute
-c**Project ID:** 2023-001
+
+**Project ID:** 2023-001
 
 **Approval Date:** June 12, 2023
 
