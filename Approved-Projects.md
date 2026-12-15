@@ -170,6 +170,20 @@ works at getting people to join the study.\
 
 ***
 
+### ﻿﻿ Standardized occupation coding for computer-assisted epidemiological research
+
+**Why this research is needed:** Connect asks people about their jobs to help researchers study how work might affect cancer risk. To make this easier, a computer program suggests a matching job category based on what people type in. Most people pick one of the suggested categories, but researchers need to make sure these choices are accurate.\
+**Purpose of this Study:** This study will have job experts review a sample of job descriptions and the categories participants chose. The experts will check whether the categories make sense, and will also assign categories for cases where no suggested option fit.\
+**Why this matters:** Understanding job history is important for cancer research, since certain jobs and tasks may raise or lower a person's cancer risk. Making sure job categories are recorded correctly helps ensure the accuracy of future research using this information. It also helps researchers improve the tool so it works better for future participants.
+
+**Lead Investigator(s):** Dr. Melissa Friesen & Dr. Laura Beane-Freeman, National Cancer Institute
+
+**Project ID:** 2024-004
+
+**Approval Date:** December 03, 2024
+
+***
+
 ### The Role of Individual Research Participation in a Learning Health System
 
 **Why this research is needed:** Research helps us learn how to prevent and treat disease. But we don't fully understand how the act of joining a study affects the people who take part, or how it affects the health care organizations that support the research. Learning more about this can help make research participation better for everyone involved.\
